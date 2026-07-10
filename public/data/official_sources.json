@@ -1,0 +1,4720 @@
+[
+  {
+    "id": "hku",
+    "name": "The University of Hong Kong",
+    "region": "HK",
+    "country": "Hong Kong",
+    "official_domains": [
+      "hku.hk"
+    ],
+    "start_urls": [
+      "https://admissions.hku.hk/",
+      "https://admissions.hku.hk/programmes/undergraduate-programmes"
+    ],
+    "notes": "Official HKU admissions and programme pages."
+  },
+  {
+    "id": "cuhk",
+    "name": "The Chinese University of Hong Kong",
+    "region": "HK",
+    "country": "Hong Kong",
+    "official_domains": [
+      "cuhk.edu.hk"
+    ],
+    "start_urls": [
+      "https://admission.cuhk.edu.hk/",
+      "https://admission.cuhk.edu.hk/programmes/"
+    ],
+    "notes": "Official CUHK admissions programme pages."
+  },
+  {
+    "id": "hkust",
+    "name": "The Hong Kong University of Science and Technology",
+    "region": "HK",
+    "country": "Hong Kong",
+    "official_domains": [
+      "hkust.edu.hk"
+    ],
+    "start_urls": [
+      "https://join.hkust.edu.hk/",
+      "https://join.hkust.edu.hk/admissions"
+    ],
+    "notes": "Official HKUST admissions pages."
+  },
+  {
+    "id": "cityuhk",
+    "name": "City University of Hong Kong",
+    "region": "HK",
+    "country": "Hong Kong",
+    "official_domains": [
+      "cityu.edu.hk"
+    ],
+    "start_urls": [
+      "https://www.cityu.edu.hk/admo/",
+      "https://www.cityu.edu.hk/admo/programmes"
+    ],
+    "notes": "Official CityUHK admissions office pages."
+  },
+  {
+    "id": "polyu",
+    "name": "The Hong Kong Polytechnic University",
+    "region": "HK",
+    "country": "Hong Kong",
+    "official_domains": [
+      "polyu.edu.hk"
+    ],
+    "start_urls": [
+      "https://www.polyu.edu.hk/study/ug/",
+      "https://www.polyu.edu.hk/study/"
+    ],
+    "notes": "Official PolyU study and admissions pages."
+  },
+  {
+    "id": "hkbu",
+    "name": "Hong Kong Baptist University",
+    "region": "HK",
+    "country": "Hong Kong",
+    "official_domains": [
+      "hkbu.edu.hk"
+    ],
+    "start_urls": [
+      "https://admissions.hkbu.edu.hk/",
+      "https://admissions.hkbu.edu.hk/ug/programmes"
+    ],
+    "notes": "Official HKBU admissions pages."
+  },
+  {
+    "id": "lingnan",
+    "name": "Lingnan University",
+    "region": "HK",
+    "country": "Hong Kong",
+    "official_domains": [
+      "ln.edu.hk"
+    ],
+    "start_urls": [
+      "https://www.ln.edu.hk/admissions/ug/programmes",
+      "https://www.ln.edu.hk/admissions/"
+    ],
+    "notes": "Official Lingnan University admissions pages."
+  },
+  {
+    "id": "eduhk",
+    "name": "The Education University of Hong Kong",
+    "region": "HK",
+    "country": "Hong Kong",
+    "official_domains": [
+      "eduhk.hk"
+    ],
+    "start_urls": [
+      "https://www.apply.eduhk.hk/ug/",
+      "https://www.apply.eduhk.hk/"
+    ],
+    "notes": "Official EdUHK application pages."
+  },
+  {
+    "id": "oxford",
+    "name": "University of Oxford",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "ox.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing"
+    ],
+    "notes": "Official Oxford undergraduate course listing page; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "cambridge",
+    "name": "University of Cambridge",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "cam.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.undergraduate.study.cam.ac.uk/courses"
+    ],
+    "notes": "Official Cambridge undergraduate course page; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "imperial",
+    "name": "Imperial College London",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "imperial.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.imperial.ac.uk/study/courses/",
+      "https://www.imperial.ac.uk/study/apply/"
+    ],
+    "notes": "Official Imperial study pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "ucl",
+    "name": "University College London",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "ucl.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.ucl.ac.uk/prospective-students/undergraduate/degrees"
+    ],
+    "notes": "Official UCL undergraduate degree page; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "edinburgh",
+    "name": "The University of Edinburgh",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "ed.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.ed.ac.uk/studying/undergraduate/degrees"
+    ],
+    "notes": "Official Edinburgh undergraduate degree finder page; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "kcl",
+    "name": "King's College London",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "kcl.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.kcl.ac.uk/study/undergraduate/courses"
+    ],
+    "notes": "Official King's College London undergraduate course page; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "manchester",
+    "name": "The University of Manchester",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "manchester.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.manchester.ac.uk/study/undergraduate/courses/"
+    ],
+    "notes": "Official Manchester undergraduate course page; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "lse",
+    "name": "London School of Economics and Political Science",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "lse.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.lse.ac.uk/study-at-lse/Undergraduate"
+    ],
+    "notes": "Official LSE undergraduate study page; selected for global subject reputation and overall recognition."
+  },
+  {
+    "id": "bristol",
+    "name": "University of Bristol",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "bristol.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.bristol.ac.uk/study/undergraduate/"
+    ],
+    "notes": "Official Bristol undergraduate study page; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "warwick",
+    "name": "University of Warwick",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "warwick.ac.uk"
+    ],
+    "start_urls": [
+      "https://warwick.ac.uk/study/undergraduate/courses/"
+    ],
+    "notes": "Official Warwick undergraduate course page; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "princeton",
+    "name": "Princeton University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "princeton.edu"
+    ],
+    "start_urls": [
+      "https://admission.princeton.edu/",
+      "https://ua.princeton.edu/academic-units"
+    ],
+    "notes": "Official Princeton University admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "mit",
+    "name": "Massachusetts Institute of Technology",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "mit.edu",
+      "mitadmissions.org"
+    ],
+    "start_urls": [
+      "https://mitadmissions.org/apply/",
+      "https://catalog.mit.edu/degree-charts/"
+    ],
+    "notes": "Official Massachusetts Institute of Technology admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "harvard",
+    "name": "Harvard University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "harvard.edu"
+    ],
+    "start_urls": [
+      "https://college.harvard.edu/admissions",
+      "https://gsas.harvard.edu/programs-of-study"
+    ],
+    "notes": "Official Harvard University admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "stanford",
+    "name": "Stanford University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "stanford.edu"
+    ],
+    "start_urls": [
+      "https://admission.stanford.edu/",
+      "https://exploredegrees.stanford.edu/"
+    ],
+    "notes": "Official Stanford University admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "yale",
+    "name": "Yale University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "yale.edu"
+    ],
+    "start_urls": [
+      "https://admissions.yale.edu/",
+      "https://catalog.yale.edu/ycps/subjects-of-instruction/"
+    ],
+    "notes": "Official Yale University admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "caltech",
+    "name": "California Institute of Technology",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "caltech.edu"
+    ],
+    "start_urls": [
+      "https://www.admissions.caltech.edu/apply",
+      "https://catalog.caltech.edu/current/"
+    ],
+    "notes": "Official California Institute of Technology admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "duke",
+    "name": "Duke University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "duke.edu"
+    ],
+    "start_urls": [
+      "https://admissions.duke.edu/",
+      "https://registrar.duke.edu/university-bulletins/"
+    ],
+    "notes": "Official Duke University admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "johns-hopkins",
+    "name": "Johns Hopkins University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "jhu.edu"
+    ],
+    "start_urls": [
+      "https://apply.jhu.edu/",
+      "https://e-catalogue.jhu.edu/"
+    ],
+    "notes": "Official Johns Hopkins University admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "northwestern",
+    "name": "Northwestern University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "northwestern.edu"
+    ],
+    "start_urls": [
+      "https://admissions.northwestern.edu/",
+      "https://catalogs.northwestern.edu/undergraduate/"
+    ],
+    "notes": "Official Northwestern University admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "upenn",
+    "name": "University of Pennsylvania",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "upenn.edu"
+    ],
+    "start_urls": [
+      "https://admissions.upenn.edu/admissions-and-financial-aid/apply-for-admission",
+      "https://catalog.upenn.edu/programs/"
+    ],
+    "notes": "Official University of Pennsylvania admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "columbia",
+    "name": "Columbia University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "columbia.edu"
+    ],
+    "start_urls": [
+      "https://undergrad.admissions.columbia.edu/apply",
+      "https://bulletin.columbia.edu/columbia-college/departments-instruction/"
+    ],
+    "notes": "Official Columbia University admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "cornell",
+    "name": "Cornell University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "cornell.edu"
+    ],
+    "start_urls": [
+      "https://admissions.cornell.edu/",
+      "https://courses.cornell.edu/"
+    ],
+    "notes": "Official Cornell University admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "chicago",
+    "name": "University of Chicago",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "uchicago.edu"
+    ],
+    "start_urls": [
+      "https://collegeadmissions.uchicago.edu/apply",
+      "https://collegecatalog.uchicago.edu/"
+    ],
+    "notes": "Official University of Chicago admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "brown",
+    "name": "Brown University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "brown.edu"
+    ],
+    "start_urls": [
+      "https://admission.brown.edu/",
+      "https://bulletin.brown.edu/"
+    ],
+    "notes": "Official Brown University admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "dartmouth",
+    "name": "Dartmouth College",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "dartmouth.edu"
+    ],
+    "start_urls": [
+      "https://admissions.dartmouth.edu/",
+      "https://admissions.dartmouth.edu/academics/majors-and-minors"
+    ],
+    "notes": "Official Dartmouth College admissions and academic programme pages; selected for top overall ranking and global recognition."
+  },
+  {
+    "id": "vanderbilt",
+    "name": "Vanderbilt University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "vanderbilt.edu"
+    ],
+    "start_urls": [
+      "https://admissions.vanderbilt.edu/",
+      "https://catalog.vanderbilt.edu/"
+    ],
+    "notes": "Official Vanderbilt University admissions and academic programme pages; selected for top overall ranking and national recognition."
+  },
+  {
+    "id": "rice",
+    "name": "Rice University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "rice.edu"
+    ],
+    "start_urls": [
+      "https://admission.rice.edu/",
+      "https://ga.rice.edu/"
+    ],
+    "notes": "Official Rice University admissions and academic programme pages; selected for top overall ranking and national recognition."
+  },
+  {
+    "id": "notre-dame",
+    "name": "University of Notre Dame",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "nd.edu"
+    ],
+    "start_urls": [
+      "https://admissions.nd.edu/",
+      "https://catalog.nd.edu/"
+    ],
+    "notes": "Official University of Notre Dame admissions and academic programme pages; selected for top overall ranking and national recognition."
+  },
+  {
+    "id": "ucla",
+    "name": "University of California, Los Angeles",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "ucla.edu"
+    ],
+    "start_urls": [
+      "https://admission.ucla.edu/",
+      "https://admission.ucla.edu/apply/majors"
+    ],
+    "notes": "Official University of California, Los Angeles admissions and academic programme pages; selected for top public university ranking and global recognition."
+  },
+  {
+    "id": "berkeley",
+    "name": "University of California, Berkeley",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "berkeley.edu"
+    ],
+    "start_urls": [
+      "https://admissions.berkeley.edu/",
+      "https://guide.berkeley.edu/undergraduate/degree-programs/"
+    ],
+    "notes": "Official University of California, Berkeley admissions and academic programme pages; selected for top public university ranking and global recognition."
+  },
+  {
+    "id": "carnegie-mellon",
+    "name": "Carnegie Mellon University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "cmu.edu"
+    ],
+    "start_urls": [
+      "https://www.cmu.edu/admission/",
+      "https://coursecatalog.web.cmu.edu/"
+    ],
+    "notes": "Official Carnegie Mellon University admissions and academic programme pages; selected for top overall ranking and technology reputation."
+  },
+  {
+    "id": "georgetown",
+    "name": "Georgetown University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "georgetown.edu"
+    ],
+    "start_urls": [
+      "https://uadmissions.georgetown.edu/",
+      "https://bulletin.georgetown.edu/"
+    ],
+    "notes": "Official Georgetown University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "emory",
+    "name": "Emory University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "emory.edu"
+    ],
+    "start_urls": [
+      "https://apply.emory.edu/",
+      "https://catalog.college.emory.edu/"
+    ],
+    "notes": "Official Emory University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "umich",
+    "name": "University of Michigan",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "umich.edu"
+    ],
+    "start_urls": [
+      "https://admissions.umich.edu/",
+      "https://lsa.umich.edu/lsa/academics/majors-minors.html"
+    ],
+    "notes": "Official University of Michigan admissions and academic programme pages; selected for top public university ranking and global recognition."
+  },
+  {
+    "id": "usc",
+    "name": "University of Southern California",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "usc.edu"
+    ],
+    "start_urls": [
+      "https://admission.usc.edu/prospective-students/how-to-apply/",
+      "https://catalogue.usc.edu/"
+    ],
+    "notes": "Official University of Southern California admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "uva",
+    "name": "University of Virginia",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "virginia.edu"
+    ],
+    "start_urls": [
+      "https://admission.virginia.edu/",
+      "https://records.ureg.virginia.edu/"
+    ],
+    "notes": "Official University of Virginia admissions and academic programme pages; selected for top public university ranking and national recognition."
+  },
+  {
+    "id": "unc-chapel-hill",
+    "name": "University of North Carolina at Chapel Hill",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "unc.edu"
+    ],
+    "start_urls": [
+      "https://admissions.unc.edu/",
+      "https://catalog.unc.edu/undergraduate/programs-study/"
+    ],
+    "notes": "Official University of North Carolina at Chapel Hill admissions and academic programme pages; selected for top public university ranking and national recognition."
+  },
+  {
+    "id": "nyu",
+    "name": "New York University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "nyu.edu"
+    ],
+    "start_urls": [
+      "https://admissions.nyu.edu/",
+      "https://bulletins.nyu.edu/"
+    ],
+    "notes": "Official New York University admissions and academic programme pages; selected for global recognition and strong overall ranking."
+  },
+  {
+    "id": "washustl",
+    "name": "Washington University in St. Louis",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "wustl.edu"
+    ],
+    "start_urls": [
+      "https://admissions.wustl.edu/",
+      "https://bulletin.wustl.edu/"
+    ],
+    "notes": "Official Washington University in St. Louis admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "uc-san-diego",
+    "name": "University of California, San Diego",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "ucsd.edu"
+    ],
+    "start_urls": [
+      "https://admissions.ucsd.edu/",
+      "https://catalog.ucsd.edu/front/courses.html"
+    ],
+    "notes": "Official University of California, San Diego admissions and academic programme pages; selected for top public university ranking and research reputation."
+  },
+  {
+    "id": "florida",
+    "name": "University of Florida",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "ufl.edu"
+    ],
+    "start_urls": [
+      "https://admissions.ufl.edu/",
+      "https://catalog.ufl.edu/UGRD/colleges-schools/"
+    ],
+    "notes": "Official University of Florida admissions and academic programme pages; selected for top public university ranking and national recognition."
+  },
+  {
+    "id": "ut-austin",
+    "name": "The University of Texas at Austin",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "utexas.edu"
+    ],
+    "start_urls": [
+      "https://admissions.utexas.edu/",
+      "https://catalog.utexas.edu/undergraduate/fields-of-study/"
+    ],
+    "notes": "Official The University of Texas at Austin admissions and academic programme pages; selected for top public university ranking and global recognition."
+  },
+  {
+    "id": "georgia-tech",
+    "name": "Georgia Institute of Technology",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "gatech.edu"
+    ],
+    "start_urls": [
+      "https://admission.gatech.edu/",
+      "https://catalog.gatech.edu/programs/"
+    ],
+    "notes": "Official Georgia Institute of Technology admissions and academic programme pages; selected for top public university ranking and technology reputation."
+  },
+  {
+    "id": "uc-davis",
+    "name": "University of California, Davis",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "ucdavis.edu"
+    ],
+    "start_urls": [
+      "https://www.ucdavis.edu/admissions",
+      "https://catalog.ucdavis.edu/departments-programs-degrees/"
+    ],
+    "notes": "Official University of California, Davis admissions and academic programme pages; selected for top public university ranking and research reputation."
+  },
+  {
+    "id": "uc-irvine",
+    "name": "University of California, Irvine",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "uci.edu"
+    ],
+    "start_urls": [
+      "https://admissions.uci.edu/",
+      "https://catalogue.uci.edu/"
+    ],
+    "notes": "Official University of California, Irvine admissions and academic programme pages; selected for top public university ranking and research reputation."
+  },
+  {
+    "id": "uc-santa-barbara",
+    "name": "University of California, Santa Barbara",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "ucsb.edu"
+    ],
+    "start_urls": [
+      "https://admissions.sa.ucsb.edu/",
+      "https://catalog.ucsb.edu/"
+    ],
+    "notes": "Official University of California, Santa Barbara admissions and academic programme pages; selected for top public university ranking and research reputation."
+  },
+  {
+    "id": "boston-college",
+    "name": "Boston College",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "bc.edu"
+    ],
+    "start_urls": [
+      "https://www.bc.edu/bc-web/admission.html",
+      "https://www.bc.edu/bc-web/academics/sites/university-catalog.html"
+    ],
+    "notes": "Official Boston College admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "boston-university",
+    "name": "Boston University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "bu.edu"
+    ],
+    "start_urls": [
+      "https://www.bu.edu/admissions/",
+      "https://www.bu.edu/academics/"
+    ],
+    "notes": "Official Boston University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "tufts",
+    "name": "Tufts University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "tufts.edu"
+    ],
+    "start_urls": [
+      "https://admissions.tufts.edu/",
+      "https://catalog.tufts.edu/"
+    ],
+    "notes": "Official Tufts University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "rochester",
+    "name": "University of Rochester",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "rochester.edu"
+    ],
+    "start_urls": [
+      "https://admissions.rochester.edu/",
+      "https://www.rochester.edu/college/academics/undergraduate/majors.html"
+    ],
+    "notes": "Official University of Rochester admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "case-western",
+    "name": "Case Western Reserve University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "case.edu"
+    ],
+    "start_urls": [
+      "https://admission.case.edu/",
+      "https://bulletin.case.edu/"
+    ],
+    "notes": "Official Case Western Reserve University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "wake-forest",
+    "name": "Wake Forest University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "wfu.edu"
+    ],
+    "start_urls": [
+      "https://admissions.wfu.edu/",
+      "https://bulletin.wfu.edu/"
+    ],
+    "notes": "Official Wake Forest University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "illinois-urbana-champaign",
+    "name": "University of Illinois Urbana-Champaign",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "illinois.edu"
+    ],
+    "start_urls": [
+      "https://www.admissions.illinois.edu/",
+      "https://catalog.illinois.edu/undergraduate/"
+    ],
+    "notes": "Official University of Illinois Urbana-Champaign admissions and academic programme pages; selected for top public university ranking and research reputation."
+  },
+  {
+    "id": "wisconsin-madison",
+    "name": "University of Wisconsin-Madison",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "wisc.edu"
+    ],
+    "start_urls": [
+      "https://admissions.wisc.edu/",
+      "https://guide.wisc.edu/undergraduate/"
+    ],
+    "notes": "Official University of Wisconsin-Madison admissions and academic programme pages; selected for top public university ranking and research reputation."
+  },
+  {
+    "id": "washington",
+    "name": "University of Washington",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "washington.edu"
+    ],
+    "start_urls": [
+      "https://admit.washington.edu/",
+      "https://www.washington.edu/students/gencat/degree_programsTOC.html"
+    ],
+    "notes": "Official University of Washington admissions and academic programme pages; selected for top public university ranking and global research reputation."
+  },
+  {
+    "id": "northeastern",
+    "name": "Northeastern University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "northeastern.edu"
+    ],
+    "start_urls": [
+      "https://admissions.northeastern.edu/",
+      "https://catalog.northeastern.edu/undergraduate/"
+    ],
+    "notes": "Official Northeastern University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "william-mary",
+    "name": "William & Mary",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "wm.edu"
+    ],
+    "start_urls": [
+      "https://www.wm.edu/admission/",
+      "https://catalog.wm.edu/"
+    ],
+    "notes": "Official William & Mary admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "brandeis",
+    "name": "Brandeis University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "brandeis.edu"
+    ],
+    "start_urls": [
+      "https://www.brandeis.edu/admissions/",
+      "https://www.brandeis.edu/registrar/bulletin/"
+    ],
+    "notes": "Official Brandeis University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "tulane",
+    "name": "Tulane University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "tulane.edu"
+    ],
+    "start_urls": [
+      "https://admission.tulane.edu/",
+      "https://catalog.tulane.edu/"
+    ],
+    "notes": "Official Tulane University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "lehigh",
+    "name": "Lehigh University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "lehigh.edu"
+    ],
+    "start_urls": [
+      "https://www1.lehigh.edu/admissions",
+      "https://catalog.lehigh.edu/"
+    ],
+    "notes": "Official Lehigh University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "ohio-state",
+    "name": "The Ohio State University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "osu.edu"
+    ],
+    "start_urls": [
+      "https://undergrad.osu.edu/",
+      "https://undergrad.osu.edu/majors-and-academics/majors"
+    ],
+    "notes": "Official The Ohio State University admissions and academic programme pages; selected for top public university recognition and research scale."
+  },
+  {
+    "id": "purdue",
+    "name": "Purdue University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "purdue.edu"
+    ],
+    "start_urls": [
+      "https://www.admissions.purdue.edu/",
+      "https://catalog.purdue.edu/"
+    ],
+    "notes": "Official Purdue University admissions and academic programme pages; selected for top public university ranking and technology reputation."
+  },
+  {
+    "id": "maryland-college-park",
+    "name": "University of Maryland, College Park",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "umd.edu"
+    ],
+    "start_urls": [
+      "https://admissions.umd.edu/",
+      "https://academiccatalog.umd.edu/"
+    ],
+    "notes": "Official University of Maryland, College Park admissions and academic programme pages; selected for top public university ranking and research reputation."
+  },
+  {
+    "id": "rutgers-new-brunswick",
+    "name": "Rutgers University-New Brunswick",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "rutgers.edu"
+    ],
+    "start_urls": [
+      "https://admissions.rutgers.edu/",
+      "https://catalogs.rutgers.edu/"
+    ],
+    "notes": "Official Rutgers University-New Brunswick admissions and academic programme pages; selected for top public university recognition and research reputation."
+  },
+  {
+    "id": "penn-state",
+    "name": "Pennsylvania State University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "psu.edu"
+    ],
+    "start_urls": [
+      "https://admissions.psu.edu/",
+      "https://bulletins.psu.edu/undergraduate/"
+    ],
+    "notes": "Official Pennsylvania State University admissions and academic programme pages; selected for top public university recognition and research scale."
+  },
+  {
+    "id": "texas-a-m",
+    "name": "Texas A&M University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "tamu.edu"
+    ],
+    "start_urls": [
+      "https://admissions.tamu.edu/",
+      "https://catalog.tamu.edu/"
+    ],
+    "notes": "Official Texas A&M University admissions and academic programme pages; selected for top public university recognition and research scale."
+  },
+  {
+    "id": "minnesota-twin-cities",
+    "name": "University of Minnesota Twin Cities",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "umn.edu"
+    ],
+    "start_urls": [
+      "https://admissions.tc.umn.edu/",
+      "https://admissions.tc.umn.edu/academics-majors"
+    ],
+    "notes": "Official University of Minnesota Twin Cities admissions and academic programme pages; selected for top public university recognition and research reputation."
+  },
+  {
+    "id": "virginia-tech",
+    "name": "Virginia Tech",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "vt.edu"
+    ],
+    "start_urls": [
+      "https://www.vt.edu/admissions.html",
+      "https://catalog.vt.edu/undergraduate/"
+    ],
+    "notes": "Official Virginia Tech admissions and academic programme pages; selected for top public university recognition and research reputation."
+  },
+  {
+    "id": "georgia",
+    "name": "University of Georgia",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "uga.edu"
+    ],
+    "start_urls": [
+      "https://www.admissions.uga.edu/",
+      "https://bulletin.uga.edu/"
+    ],
+    "notes": "Official University of Georgia admissions and academic programme pages; selected for top public university recognition and national ranking."
+  },
+  {
+    "id": "nc-state",
+    "name": "North Carolina State University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "ncsu.edu"
+    ],
+    "start_urls": [
+      "https://admissions.ncsu.edu/",
+      "https://catalog.ncsu.edu/undergraduate/"
+    ],
+    "notes": "Official North Carolina State University admissions and academic programme pages; selected for top public university recognition and research reputation."
+  },
+  {
+    "id": "florida-state",
+    "name": "Florida State University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "fsu.edu"
+    ],
+    "start_urls": [
+      "https://admissions.fsu.edu/",
+      "https://academic-guide.fsu.edu/"
+    ],
+    "notes": "Official Florida State University admissions and academic programme pages; selected for top public university recognition and national ranking."
+  },
+  {
+    "id": "miami",
+    "name": "University of Miami",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "miami.edu"
+    ],
+    "start_urls": [
+      "https://admissions.miami.edu/",
+      "https://bulletin.miami.edu/"
+    ],
+    "notes": "Official University of Miami admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "pittsburgh",
+    "name": "University of Pittsburgh",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "pitt.edu"
+    ],
+    "start_urls": [
+      "https://admissions.pitt.edu/",
+      "https://catalog.upp.pitt.edu/"
+    ],
+    "notes": "Official University of Pittsburgh admissions and academic programme pages; selected for strong overall ranking and research reputation."
+  },
+  {
+    "id": "syracuse",
+    "name": "Syracuse University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "syracuse.edu"
+    ],
+    "start_urls": [
+      "https://www.syracuse.edu/admissions/",
+      "https://coursecatalog.syracuse.edu/"
+    ],
+    "notes": "Official Syracuse University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "fordham",
+    "name": "Fordham University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "fordham.edu"
+    ],
+    "start_urls": [
+      "https://www.fordham.edu/admissions-and-aid/undergraduate-admission/",
+      "https://bulletins.fordham.edu/"
+    ],
+    "notes": "Official Fordham University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "rpi",
+    "name": "Rensselaer Polytechnic Institute",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "rpi.edu"
+    ],
+    "start_urls": [
+      "https://admissions.rpi.edu/",
+      "https://catalog.rpi.edu/"
+    ],
+    "notes": "Official Rensselaer Polytechnic Institute admissions and academic programme pages; selected for strong technology reputation and recognition."
+  },
+  {
+    "id": "santa-clara",
+    "name": "Santa Clara University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "scu.edu"
+    ],
+    "start_urls": [
+      "https://www.scu.edu/admission/undergraduate/",
+      "https://www.scu.edu/bulletin/undergraduate/"
+    ],
+    "notes": "Official Santa Clara University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "george-washington",
+    "name": "George Washington University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "gwu.edu"
+    ],
+    "start_urls": [
+      "https://admissions.gwu.edu/",
+      "https://bulletin.gwu.edu/"
+    ],
+    "notes": "Official George Washington University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "american",
+    "name": "American University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "american.edu"
+    ],
+    "start_urls": [
+      "https://www.american.edu/admissions/",
+      "https://www.american.edu/provost/registrar/university-catalog.cfm"
+    ],
+    "notes": "Official American University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "baylor",
+    "name": "Baylor University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "baylor.edu"
+    ],
+    "start_urls": [
+      "https://admissions.web.baylor.edu/",
+      "https://catalog.baylor.edu/"
+    ],
+    "notes": "Official Baylor University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "southern-methodist",
+    "name": "Southern Methodist University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "smu.edu"
+    ],
+    "start_urls": [
+      "https://www.smu.edu/admission",
+      "https://catalog.smu.edu/"
+    ],
+    "notes": "Official Southern Methodist University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "tcu",
+    "name": "Texas Christian University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "tcu.edu"
+    ],
+    "start_urls": [
+      "https://admissions.tcu.edu/",
+      "https://catalog.tcu.edu/"
+    ],
+    "notes": "Official Texas Christian University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "connecticut",
+    "name": "University of Connecticut",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "uconn.edu"
+    ],
+    "start_urls": [
+      "https://admissions.uconn.edu/",
+      "https://catalog.uconn.edu/directory-of-courses/"
+    ],
+    "notes": "Official University of Connecticut admissions and academic programme pages; selected for public university recognition and research reputation."
+  },
+  {
+    "id": "indiana-bloomington",
+    "name": "Indiana University Bloomington",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "indiana.edu",
+      "iu.edu"
+    ],
+    "start_urls": [
+      "https://admissions.indiana.edu/",
+      "https://bulletins.iu.edu/iub/"
+    ],
+    "notes": "Official Indiana University Bloomington admissions and academic programme pages; selected for public university recognition and research reputation."
+  },
+  {
+    "id": "michigan-state",
+    "name": "Michigan State University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "msu.edu"
+    ],
+    "start_urls": [
+      "https://admissions.msu.edu/",
+      "https://reg.msu.edu/academicprograms/"
+    ],
+    "notes": "Official Michigan State University admissions and academic programme pages; selected for public university recognition and research scale."
+  },
+  {
+    "id": "iowa",
+    "name": "University of Iowa",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "uiowa.edu"
+    ],
+    "start_urls": [
+      "https://admissions.uiowa.edu/",
+      "https://catalog.registrar.uiowa.edu/"
+    ],
+    "notes": "Official University of Iowa admissions and academic programme pages; selected for public university recognition and research reputation."
+  },
+  {
+    "id": "colorado-boulder",
+    "name": "University of Colorado Boulder",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "colorado.edu"
+    ],
+    "start_urls": [
+      "https://www.colorado.edu/admissions/",
+      "https://catalog.colorado.edu/undergraduate/"
+    ],
+    "notes": "Official University of Colorado Boulder admissions and academic programme pages; selected for public university recognition and research reputation."
+  },
+  {
+    "id": "colorado-school-of-mines",
+    "name": "Colorado School of Mines",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "mines.edu"
+    ],
+    "start_urls": [
+      "https://www.mines.edu/admissions/",
+      "https://catalog.mines.edu/"
+    ],
+    "notes": "Official Colorado School of Mines admissions and academic programme pages; selected for engineering reputation and strong national recognition."
+  },
+  {
+    "id": "denver",
+    "name": "University of Denver",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "du.edu"
+    ],
+    "start_urls": [
+      "https://www.du.edu/admission-aid/undergraduate-admission",
+      "https://bulletin.du.edu/"
+    ],
+    "notes": "Official University of Denver admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "arizona",
+    "name": "University of Arizona",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "arizona.edu"
+    ],
+    "start_urls": [
+      "https://www.arizona.edu/admissions",
+      "https://catalog.arizona.edu/"
+    ],
+    "notes": "Official University of Arizona admissions and academic programme pages; selected for public university recognition and research reputation."
+  },
+  {
+    "id": "arizona-state",
+    "name": "Arizona State University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "asu.edu"
+    ],
+    "start_urls": [
+      "https://admission.asu.edu/",
+      "https://degrees.apps.asu.edu/bachelors"
+    ],
+    "notes": "Official Arizona State University admissions and academic programme pages; selected for public university recognition and research scale."
+  },
+  {
+    "id": "utah",
+    "name": "University of Utah",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "utah.edu"
+    ],
+    "start_urls": [
+      "https://admissions.utah.edu/",
+      "https://catalog.utah.edu/"
+    ],
+    "notes": "Official University of Utah admissions and academic programme pages; selected for public university recognition and research reputation."
+  },
+  {
+    "id": "byu",
+    "name": "Brigham Young University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "byu.edu"
+    ],
+    "start_urls": [
+      "https://admissions.byu.edu/",
+      "https://catalog.byu.edu/programs"
+    ],
+    "notes": "Official Brigham Young University admissions and academic programme pages; selected for strong national recognition."
+  },
+  {
+    "id": "oregon",
+    "name": "University of Oregon",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "uoregon.edu"
+    ],
+    "start_urls": [
+      "https://admissions.uoregon.edu/",
+      "https://catalog.uoregon.edu/"
+    ],
+    "notes": "Official University of Oregon admissions and academic programme pages; selected for public university recognition and national ranking."
+  },
+  {
+    "id": "umass-amherst",
+    "name": "University of Massachusetts Amherst",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "umass.edu"
+    ],
+    "start_urls": [
+      "https://www.umass.edu/admissions",
+      "https://guide.umass.edu/undergradguide/current/"
+    ],
+    "notes": "Official University of Massachusetts Amherst admissions and academic programme pages; selected for public university recognition and research reputation."
+  },
+  {
+    "id": "stony-brook",
+    "name": "Stony Brook University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "stonybrook.edu"
+    ],
+    "start_urls": [
+      "https://www.stonybrook.edu/undergraduate-admissions/",
+      "https://www.stonybrook.edu/sb/bulletin/current/academicprograms/"
+    ],
+    "notes": "Official Stony Brook University admissions and academic programme pages; selected for public university recognition and research reputation."
+  },
+  {
+    "id": "binghamton",
+    "name": "Binghamton University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "binghamton.edu"
+    ],
+    "start_urls": [
+      "https://www.binghamton.edu/admissions/",
+      "https://www.binghamton.edu/academics/programs.html"
+    ],
+    "notes": "Official Binghamton University admissions and academic programme pages; selected for public university recognition and national ranking."
+  },
+  {
+    "id": "buffalo",
+    "name": "University at Buffalo",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "buffalo.edu"
+    ],
+    "start_urls": [
+      "https://admissions.buffalo.edu/",
+      "https://catalogs.buffalo.edu/"
+    ],
+    "notes": "Official University at Buffalo admissions and academic programme pages; selected for public university recognition and research reputation."
+  },
+  {
+    "id": "stevens",
+    "name": "Stevens Institute of Technology",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "stevens.edu"
+    ],
+    "start_urls": [
+      "https://www.stevens.edu/admission-aid/undergraduate-admissions",
+      "https://www.stevens.edu/page-basic/academic-catalog"
+    ],
+    "notes": "Official Stevens Institute of Technology admissions and academic programme pages; selected for technology reputation and recognition."
+  },
+  {
+    "id": "wpi",
+    "name": "Worcester Polytechnic Institute",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "wpi.edu"
+    ],
+    "start_urls": [
+      "https://www.wpi.edu/admissions/undergraduate",
+      "https://www.wpi.edu/academics/study"
+    ],
+    "notes": "Official Worcester Polytechnic Institute admissions and academic programme pages; selected for technology reputation and recognition."
+  },
+  {
+    "id": "drexel",
+    "name": "Drexel University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "drexel.edu"
+    ],
+    "start_urls": [
+      "https://drexel.edu/admissions/",
+      "https://catalog.drexel.edu/"
+    ],
+    "notes": "Official Drexel University admissions and academic programme pages; selected for strong overall ranking and recognition."
+  },
+  {
+    "id": "delaware",
+    "name": "University of Delaware",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "udel.edu"
+    ],
+    "start_urls": [
+      "https://www.udel.edu/apply/undergraduate-admissions/",
+      "https://catalog.udel.edu/"
+    ],
+    "notes": "Official University of Delaware admissions and academic programme pages; selected for public university recognition and national ranking."
+  },
+  {
+    "id": "temple",
+    "name": "Temple University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "temple.edu"
+    ],
+    "start_urls": [
+      "https://admissions.temple.edu/",
+      "https://bulletin.temple.edu/"
+    ],
+    "notes": "Official Temple University admissions and academic programme pages; selected for public university recognition and national ranking."
+  },
+  {
+    "id": "auburn",
+    "name": "Auburn University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "auburn.edu"
+    ],
+    "start_urls": [
+      "https://www.auburn.edu/admissions/",
+      "https://bulletin.auburn.edu/"
+    ],
+    "notes": "Official Auburn University admissions and academic programme pages; selected for public university recognition and national ranking."
+  },
+  {
+    "id": "clemson",
+    "name": "Clemson University",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "clemson.edu"
+    ],
+    "start_urls": [
+      "https://www.clemson.edu/admissions/",
+      "https://catalog.clemson.edu/"
+    ],
+    "notes": "Official Clemson University admissions and academic programme pages; selected for public university recognition and national ranking."
+  },
+  {
+    "id": "tennessee-knoxville",
+    "name": "University of Tennessee, Knoxville",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "utk.edu"
+    ],
+    "start_urls": [
+      "https://admissions.utk.edu/",
+      "https://catalog.utk.edu/"
+    ],
+    "notes": "Official University of Tennessee, Knoxville admissions and academic programme pages; selected for public university recognition and national ranking."
+  },
+  {
+    "id": "south-carolina",
+    "name": "University of South Carolina",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "sc.edu"
+    ],
+    "start_urls": [
+      "https://sc.edu/about/offices_and_divisions/undergraduate_admissions/",
+      "https://academicbulletins.sc.edu/undergraduate/"
+    ],
+    "notes": "Official University of South Carolina admissions and academic programme pages; selected for public university recognition and national ranking."
+  },
+  {
+    "id": "alabama",
+    "name": "The University of Alabama",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "ua.edu"
+    ],
+    "start_urls": [
+      "https://adm.ua.edu/",
+      "https://catalog.ua.edu/"
+    ],
+    "notes": "Official The University of Alabama admissions and academic programme pages; selected for public university recognition and national ranking."
+  },
+  {
+    "id": "oklahoma",
+    "name": "University of Oklahoma",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "ou.edu"
+    ],
+    "start_urls": [
+      "https://www.ou.edu/admissions",
+      "https://www.ou.edu/registrar/academic-records/catalog"
+    ],
+    "notes": "Official University of Oklahoma admissions and academic programme pages; selected for public university recognition and national ranking."
+  },
+  {
+    "id": "kansas",
+    "name": "University of Kansas",
+    "region": "US",
+    "country": "United States",
+    "official_domains": [
+      "ku.edu"
+    ],
+    "start_urls": [
+      "https://admissions.ku.edu/",
+      "https://catalog.ku.edu/"
+    ],
+    "notes": "Official University of Kansas admissions and academic programme pages; selected for public university recognition and national ranking."
+  },
+  {
+    "id": "melbourne",
+    "name": "The University of Melbourne",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "unimelb.edu.au"
+    ],
+    "start_urls": [
+      "https://study.unimelb.edu.au/find/courses/",
+      "https://study.unimelb.edu.au/how-to-apply"
+    ],
+    "notes": "Official University of Melbourne study pages."
+  },
+  {
+    "id": "sydney",
+    "name": "The University of Sydney",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "sydney.edu.au"
+    ],
+    "start_urls": [
+      "https://www.sydney.edu.au/courses/",
+      "https://www.sydney.edu.au/study/applying.html"
+    ],
+    "notes": "Official University of Sydney courses and application pages."
+  },
+  {
+    "id": "unsw",
+    "name": "UNSW Sydney",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "unsw.edu.au"
+    ],
+    "start_urls": [
+      "https://www.unsw.edu.au/study/find-a-degree-or-course",
+      "https://www.unsw.edu.au/study/how-to-apply"
+    ],
+    "notes": "Official UNSW study pages."
+  },
+  {
+    "id": "anu",
+    "name": "Australian National University",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "anu.edu.au"
+    ],
+    "start_urls": [
+      "https://programsandcourses.anu.edu.au/",
+      "https://www.anu.edu.au/study/apply"
+    ],
+    "notes": "Official ANU programs and application pages."
+  },
+  {
+    "id": "monash",
+    "name": "Monash University",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "monash.edu"
+    ],
+    "start_urls": [
+      "https://www.monash.edu/study/courses",
+      "https://www.monash.edu/study/how-to-apply"
+    ],
+    "notes": "Official Monash study pages."
+  },
+  {
+    "id": "uq",
+    "name": "The University of Queensland",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "uq.edu.au"
+    ],
+    "start_urls": [
+      "https://study.uq.edu.au/study-options",
+      "https://study.uq.edu.au/admissions"
+    ],
+    "notes": "Official UQ study pages."
+  },
+  {
+    "id": "nus",
+    "name": "National University of Singapore",
+    "region": "SG",
+    "country": "Singapore",
+    "official_domains": [
+      "nus.edu.sg"
+    ],
+    "start_urls": [
+      "https://www.nus.edu.sg/oam/undergraduate-programmes",
+      "https://www.nus.edu.sg/oam/admissions"
+    ],
+    "notes": "Official NUS Office of Admissions pages."
+  },
+  {
+    "id": "ntu",
+    "name": "Nanyang Technological University",
+    "region": "SG",
+    "country": "Singapore",
+    "official_domains": [
+      "ntu.edu.sg"
+    ],
+    "start_urls": [
+      "https://www.ntu.edu.sg/admissions/undergraduate",
+      "https://www.ntu.edu.sg/admissions/undergraduate/programmes"
+    ],
+    "notes": "Official NTU admissions pages."
+  },
+  {
+    "id": "smu",
+    "name": "Singapore Management University",
+    "region": "SG",
+    "country": "Singapore",
+    "official_domains": [
+      "smu.edu.sg"
+    ],
+    "start_urls": [
+      "https://admissions.smu.edu.sg/admissions",
+      "https://admissions.smu.edu.sg/programmes"
+    ],
+    "notes": "Official SMU admissions pages."
+  },
+  {
+    "id": "sutd",
+    "name": "Singapore University of Technology and Design",
+    "region": "SG",
+    "country": "Singapore",
+    "official_domains": [
+      "sutd.edu.sg"
+    ],
+    "start_urls": [
+      "https://www.sutd.edu.sg/Admissions/Undergraduate",
+      "https://www.sutd.edu.sg/Admissions"
+    ],
+    "notes": "Official SUTD admissions pages."
+  },
+  {
+    "id": "sit",
+    "name": "Singapore Institute of Technology",
+    "region": "SG",
+    "country": "Singapore",
+    "official_domains": [
+      "singaporetech.edu.sg"
+    ],
+    "start_urls": [
+      "https://www.singaporetech.edu.sg/undergraduate-programmes",
+      "https://www.singaporetech.edu.sg/admissions"
+    ],
+    "notes": "Official SIT programmes and admissions pages."
+  },
+  {
+    "id": "suss",
+    "name": "Singapore University of Social Sciences",
+    "region": "SG",
+    "country": "Singapore",
+    "official_domains": [
+      "suss.edu.sg"
+    ],
+    "start_urls": [
+      "https://www.suss.edu.sg/full-time-undergraduate",
+      "https://www.suss.edu.sg/admissions"
+    ],
+    "notes": "Official SUSS admissions pages."
+  },
+  {
+    "id": "eth-zurich",
+    "name": "ETH Zurich",
+    "region": "CH",
+    "country": "Switzerland",
+    "official_domains": [
+      "ethz.ch"
+    ],
+    "start_urls": [
+      "https://ethz.ch/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =8 (display position 8); official homepage discovered via ROR https://ror.org/05a28rw58. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "epfl-ecole-polytechnique-federale-de-lausanne",
+    "name": "EPFL – École polytechnique fédérale de Lausanne",
+    "region": "CH",
+    "country": "Switzerland",
+    "official_domains": [
+      "epfl.ch"
+    ],
+    "start_urls": [
+      "http://www.epfl.ch/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =22 (display position 22); official homepage discovered via ROR https://ror.org/02s376052. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "technical-university-of-munich",
+    "name": "Technical University of Munich",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "tum.de"
+    ],
+    "start_urls": [
+      "https://www.tum.de/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 25 (display position 25); official homepage discovered via ROR https://ror.org/02kkvpp62. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-toronto",
+    "name": "University of Toronto",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "utoronto.ca"
+    ],
+    "start_urls": [
+      "https://www.utoronto.ca/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 32 (display position 32); official homepage discovered via ROR https://ror.org/03dbr7087. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "shanghai-jiao-tong-university",
+    "name": "Shanghai Jiao Tong University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "sjtu.edu.cn"
+    ],
+    "start_urls": [
+      "https://www.sjtu.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 36 (display position 36); official homepage discovered via ROR https://ror.org/0220qvk04. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "seoul-national-university",
+    "name": "Seoul National University",
+    "region": "KR",
+    "country": "South Korea",
+    "official_domains": [
+      "snu.ac.kr"
+    ],
+    "start_urls": [
+      "https://www.snu.ac.kr/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 38 (display position 38); official homepage discovered via ROR https://ror.org/04h9pn542. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "the-university-of-tokyo",
+    "name": "The University of Tokyo",
+    "region": "JP",
+    "country": "Japan",
+    "official_domains": [
+      "u-tokyo.ac.jp"
+    ],
+    "start_urls": [
+      "https://www.u-tokyo.ac.jp/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 39 (display position 39); official homepage discovered via ROR https://ror.org/057zh3y96. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "institut-polytechnique-de-paris",
+    "name": "Institut Polytechnique de Paris",
+    "region": "FR",
+    "country": "France",
+    "official_domains": [
+      "ip-paris.fr"
+    ],
+    "start_urls": [
+      "https://www.ip-paris.fr/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =43 (display position 44); official homepage discovered via ROR https://ror.org/042tfbd02. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-british-columbia",
+    "name": "University of British Columbia",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "ubc.ca"
+    ],
+    "start_urls": [
+      "https://www.ubc.ca/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =45 (display position 46); official homepage discovered via ROR https://ror.org/03rmrcq20. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "zhejiang-university",
+    "name": "Zhejiang University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "zju.edu.cn"
+    ],
+    "start_urls": [
+      "https://www.zju.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 47 (display position 47); official homepage discovered via ROR https://ror.org/00a2xv884. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "korea-university",
+    "name": "Korea University",
+    "region": "KR",
+    "country": "South Korea",
+    "official_domains": [
+      "korea.ac.kr"
+    ],
+    "start_urls": [
+      "https://www.korea.ac.kr/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =52 (display position 53); official homepage discovered via ROR https://ror.org/047dqcg40. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "ku-leuven",
+    "name": "KU Leuven",
+    "region": "BE",
+    "country": "Belgium",
+    "official_domains": [
+      "kuleuven.be"
+    ],
+    "start_urls": [
+      "https://www.kuleuven.be/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 59 (display position 59); official homepage discovered via ROR https://ror.org/05f950310. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "ludwig-maximilians-universitat-munchen",
+    "name": "Ludwig-Maximilians-Universität München",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "lmu.de"
+    ],
+    "start_urls": [
+      "https://www.lmu.de/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 61 (display position 61); official homepage discovered via ROR https://ror.org/05591te55. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "kfupm",
+    "name": "KFUPM",
+    "region": "SA",
+    "country": "Saudi Arabia",
+    "official_domains": [
+      "kfupm.edu.sa"
+    ],
+    "start_urls": [
+      "https://www.kfupm.edu.sa/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 63 (display position 63); official homepage discovered via ROR https://ror.org/03yez3163. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "kyoto-university",
+    "name": "Kyoto University",
+    "region": "JP",
+    "country": "Japan",
+    "official_domains": [
+      "kyoto-u.ac.jp"
+    ],
+    "start_urls": [
+      "http://www.kyoto-u.ac.jp/en"
+    ],
+    "notes": "QS World University Rankings 2027 rank 64 (display position 64); official homepage discovered via ROR https://ror.org/02kpeqv85. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "kaist",
+    "name": "KAIST",
+    "region": "KR",
+    "country": "South Korea",
+    "official_domains": [
+      "kaist.ac.kr"
+    ],
+    "start_urls": [
+      "https://www.kaist.ac.kr/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 65 (display position 65); official homepage discovered via ROR https://ror.org/05apxxy63. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universite-paris-saclay",
+    "name": "Université Paris-Saclay",
+    "region": "FR",
+    "country": "France",
+    "official_domains": [
+      "universite-paris-saclay.fr"
+    ],
+    "start_urls": [
+      "http://www.universite-paris-saclay.fr/fr"
+    ],
+    "notes": "QS World University Rankings 2027 rank 76 (display position 76); official homepage discovered via ROR https://ror.org/03xjwb503. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "the-university-of-western-australia",
+    "name": "The University of Western Australia",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "uwa.edu.au"
+    ],
+    "start_urls": [
+      "https://www.uwa.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =77 (display position 77); official homepage discovered via ROR https://ror.org/047272k79. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-leeds",
+    "name": "University of Leeds",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "leeds.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.leeds.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =77 (display position 78); official homepage discovered via ROR https://ror.org/024mrxd33. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "kth-royal-institute-of-technology",
+    "name": "KTH Royal Institute of Technology",
+    "region": "SE",
+    "country": "Sweden",
+    "official_domains": [
+      "kth.se"
+    ],
+    "start_urls": [
+      "https://www.kth.se/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =82 (display position 82); official homepage discovered via ROR https://ror.org/026vcq606. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universidad-de-buenos-aires",
+    "name": "Universidad de Buenos Aires (UBA)",
+    "region": "AR",
+    "country": "Argentina",
+    "official_domains": [
+      "uba.ar"
+    ],
+    "start_urls": [
+      "https://www.uba.ar/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 84 (display position 84); official homepage discovered via ROR https://ror.org/0081fs513. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "politecnico-di-milano",
+    "name": "Politecnico di Milano",
+    "region": "IT",
+    "country": "Italy",
+    "official_domains": [
+      "polimi.it"
+    ],
+    "start_urls": [
+      "https://polimi.it/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =87 (display position 87); official homepage discovered via ROR https://ror.org/01nffqt88. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "the-university-of-technology-sydney",
+    "name": "The University of Technology Sydney (UTS)",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "uts.edu.au"
+    ],
+    "start_urls": [
+      "https://www.uts.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =87 (display position 88); official homepage discovered via ROR https://ror.org/03f0f6041. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "institute-of-science-tokyo",
+    "name": "Institute of Science Tokyo",
+    "region": "JP",
+    "country": "Japan",
+    "official_domains": [
+      "isct.ac.jp"
+    ],
+    "start_urls": [
+      "https://www.isct.ac.jp/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =97 (display position 97); official homepage discovered via ROR https://ror.org/05dqf9946. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-nottingham",
+    "name": "University of Nottingham",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "nottingham.ac.uk"
+    ],
+    "start_urls": [
+      "http://www.nottingham.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =97 (display position 98); official homepage discovered via ROR https://ror.org/01ee9ar58. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "freie-universitaet-berlin",
+    "name": "Freie Universitaet Berlin",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "fu-berlin.de"
+    ],
+    "start_urls": [
+      "https://www.fu-berlin.de/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =98 (display position 99); official homepage discovered via ROR https://ror.org/046ak2485. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-zurich",
+    "name": "University of Zurich",
+    "region": "CH",
+    "country": "Switzerland",
+    "official_domains": [
+      "uzh.ch"
+    ],
+    "start_urls": [
+      "https://uzh.ch/de.html"
+    ],
+    "notes": "QS World University Rankings 2027 rank =98 (display position 100); official homepage discovered via ROR https://ror.org/02crff812. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "queen-mary-university-of-london",
+    "name": "Queen Mary University of London",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "qmul.ac.uk"
+    ],
+    "start_urls": [
+      "http://www.qmul.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 103 (display position 104); official homepage discovered via ROR https://ror.org/026zzn846. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "rwth-aachen-university",
+    "name": "RWTH Aachen University",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "rwth-aachen.de"
+    ],
+    "start_urls": [
+      "http://www.rwth-aachen.de/cms/~a/root/lidx/1"
+    ],
+    "notes": "QS World University Rankings 2027 rank 104 (display position 105); official homepage discovered via ROR https://ror.org/04xfq0f34. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "technical-university-of-denmark",
+    "name": "Technical University of Denmark",
+    "region": "DK",
+    "country": "Denmark",
+    "official_domains": [
+      "dtu.dk"
+    ],
+    "start_urls": [
+      "https://dtu.dk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 105 (display position 106); official homepage discovered via ROR https://ror.org/04qtj9h94. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "pohang-university-of-science-and-technology",
+    "name": "Pohang University of Science And Technology (POSTECH)",
+    "region": "KR",
+    "country": "South Korea",
+    "official_domains": [
+      "postech.ac.kr"
+    ],
+    "start_urls": [
+      "http://www.postech.ac.kr/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 106 (display position 107); official homepage discovered via ROR https://ror.org/04xysgw12. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "king-saud-university",
+    "name": "King Saud University",
+    "region": "SA",
+    "country": "Saudi Arabia",
+    "official_domains": [
+      "ksu.edu.sa"
+    ],
+    "start_urls": [
+      "https://ksu.edu.sa/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 107 (display position 108); official homepage discovered via ROR https://ror.org/02f81g417. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "sungkyunkwan-university",
+    "name": "Sungkyunkwan University (SKKU)",
+    "region": "KR",
+    "country": "South Korea",
+    "official_domains": [
+      "skku.edu"
+    ],
+    "start_urls": [
+      "https://skku.edu/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 108 (display position 109); official homepage discovered via ROR https://ror.org/04q78tk20. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "qatar-university",
+    "name": "Qatar University",
+    "region": "QA",
+    "country": "Qatar",
+    "official_domains": [
+      "qu.edu.qa"
+    ],
+    "start_urls": [
+      "http://www.qu.edu.qa/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 109 (display position 110); official homepage discovered via ROR https://ror.org/00yhnba62. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "kit-karlsruhe-institute-of-technology",
+    "name": "KIT, Karlsruhe Institute of Technology",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "kit.edu"
+    ],
+    "start_urls": [
+      "https://www.kit.edu/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 110 (display position 111); official homepage discovered via ROR https://ror.org/04t3en479. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "sapienza-university-of-rome",
+    "name": "Sapienza University of Rome",
+    "region": "IT",
+    "country": "Italy",
+    "official_domains": [
+      "uniroma1.it"
+    ],
+    "start_urls": [
+      "https://www.uniroma1.it/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =111 (display position 112); official homepage discovered via ROR https://ror.org/02be6w209. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "lomonosov-moscow-state-university",
+    "name": "Lomonosov Moscow State University",
+    "region": "RU",
+    "country": "Russia",
+    "official_domains": [
+      "msu.ru"
+    ],
+    "start_urls": [
+      "http://www.msu.ru/en"
+    ],
+    "notes": "QS World University Rankings 2027 rank =115 (display position 116); official homepage discovered via ROR https://ror.org/010pmpe69. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-st-andrews",
+    "name": "University of St Andrews",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "st-andrews.ac.uk"
+    ],
+    "start_urls": [
+      "http://www.st-andrews.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =115 (display position 117); official homepage discovered via ROR https://ror.org/02wn5qz54. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "indian-institute-of-technology-delhi",
+    "name": "Indian Institute of Technology Delhi (IITD)",
+    "region": "IN",
+    "country": "India",
+    "official_domains": [
+      "iitd.ac.in"
+    ],
+    "start_urls": [
+      "https://home.iitd.ac.in/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 118 (display position 118); official homepage discovered via ROR https://ror.org/049tgcd06. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "alma-mater-studiorum-universita-di-bologna",
+    "name": "Alma Mater Studiorum - Università di Bologna",
+    "region": "IT",
+    "country": "Italy",
+    "official_domains": [
+      "unibo.it"
+    ],
+    "start_urls": [
+      "https://www.unibo.it/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =123 (display position 123); official homepage discovered via ROR https://ror.org/01111rn36. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-helsinki",
+    "name": "University of Helsinki",
+    "region": "FI",
+    "country": "Finland",
+    "official_domains": [
+      "helsinki.fi"
+    ],
+    "start_urls": [
+      "https://www.helsinki.fi/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =123 (display position 124); official homepage discovered via ROR https://ror.org/040af2s02. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "macquarie-university",
+    "name": "Macquarie University (Sydney, Australia)",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "mq.edu.au"
+    ],
+    "start_urls": [
+      "https://www.mq.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =126 (display position 127); official homepage discovered via ROR https://ror.org/01sf06y89. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universiti-sains-malaysia",
+    "name": "Universiti Sains Malaysia (USM)",
+    "region": "MY",
+    "country": "Malaysia",
+    "official_domains": [
+      "usm.my"
+    ],
+    "start_urls": [
+      "https://www.usm.my/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =128 (display position 129); official homepage discovered via ROR https://ror.org/02rgb2k63. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universidade-de-sao-paulo",
+    "name": "Universidade de São Paulo",
+    "region": "BR",
+    "country": "Brazil",
+    "official_domains": [
+      "usp.br"
+    ],
+    "start_urls": [
+      "https://www5.usp.br/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 133 (display position 133); official homepage discovered via ROR https://ror.org/036rp1748. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "indian-institute-of-technology-bombay",
+    "name": "Indian Institute of Technology Bombay (IITB)",
+    "region": "IN",
+    "country": "India",
+    "official_domains": [
+      "iitb.ac.in"
+    ],
+    "start_urls": [
+      "http://www.iitb.ac.in/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =134 (display position 134); official homepage discovered via ROR https://ror.org/02qyf5152. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-science-and-technology-of-china",
+    "name": "University of Science and Technology of China",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "ustc.edu.cn"
+    ],
+    "start_urls": [
+      "https://ustc.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =134 (display position 135); official homepage discovered via ROR https://ror.org/04c4dkn09. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universiti-putra-malaysia",
+    "name": "Universiti Putra Malaysia (UPM)",
+    "region": "MY",
+    "country": "Malaysia",
+    "official_domains": [
+      "upm.edu.my"
+    ],
+    "start_urls": [
+      "https://upm.edu.my/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 138 (display position 138); official homepage discovered via ROR https://ror.org/02e91jd64. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-liverpool",
+    "name": "University of Liverpool",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "liv.ac.uk"
+    ],
+    "start_urls": [
+      "http://www.liv.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 139 (display position 139); official homepage discovered via ROR https://ror.org/04xs57h96. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "humboldt-universitat-zu-berlin",
+    "name": "Humboldt-Universität zu Berlin",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "hu-berlin.de"
+    ],
+    "start_urls": [
+      "https://www.hu-berlin.de/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =140 (display position 140); official homepage discovered via ROR https://ror.org/01hcx6992. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "national-tsing-hua-university-nthu",
+    "name": "National Tsing Hua University - NTHU",
+    "region": "TW",
+    "country": "Taiwan",
+    "official_domains": [
+      "nthu.edu.tw"
+    ],
+    "start_urls": [
+      "http://www.nthu.edu.tw/english"
+    ],
+    "notes": "QS World University Rankings 2027 rank =142 (display position 143); official homepage discovered via ROR https://ror.org/00zdnkx70. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universidad-nacional-autonoma-de-mexico",
+    "name": "Universidad Nacional Autónoma de México (UNAM)",
+    "region": "MX",
+    "country": "Mexico",
+    "official_domains": [
+      "unam.mx"
+    ],
+    "start_urls": [
+      "http://www.unam.mx/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 145 (display position 145); official homepage discovered via ROR https://ror.org/01tmp8f25. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "technische-universitat-berlin",
+    "name": "Technische Universität Berlin (TU Berlin)",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "tu.berlin"
+    ],
+    "start_urls": [
+      "https://www.tu.berlin/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =158 (display position 158); official homepage discovered via ROR https://ror.org/03v4gjf40. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universiti-teknologi-malaysia",
+    "name": "Universiti Teknologi Malaysia",
+    "region": "MY",
+    "country": "Malaysia",
+    "official_domains": [
+      "utm.my"
+    ],
+    "start_urls": [
+      "https://www.utm.my/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =158 (display position 159); official homepage discovered via ROR https://ror.org/026w31v75. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-york",
+    "name": "University of York",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "york.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.york.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =158 (display position 161); official homepage discovered via ROR https://ror.org/04m01e293. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universite-de-montreal",
+    "name": "Université de Montréal",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "umontreal.ca"
+    ],
+    "start_urls": [
+      "https://www.umontreal.ca/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =162 (display position 162); official homepage discovered via ROR https://ror.org/0161xgx34. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universitat-de-barcelona",
+    "name": "Universitat de Barcelona",
+    "region": "ES",
+    "country": "Spain",
+    "official_domains": [
+      "ub.edu"
+    ],
+    "start_urls": [
+      "https://web.ub.edu/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =165 (display position 165); official homepage discovered via ROR https://ror.org/021018s57. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "wuhan-university",
+    "name": "Wuhan University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "whu.edu.cn"
+    ],
+    "start_urls": [
+      "https://www.whu.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =165 (display position 166); official homepage discovered via ROR https://ror.org/033vjfk17. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "indian-institute-of-technology-madras",
+    "name": "Indian Institute of Technology Madras (IITM)",
+    "region": "IN",
+    "country": "India",
+    "official_domains": [
+      "iitm.ac.in"
+    ],
+    "start_urls": [
+      "https://www.iitm.ac.in/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 170 (display position 170); official homepage discovered via ROR https://ror.org/03v0r5n49. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "kyushu-university",
+    "name": "Kyushu University",
+    "region": "JP",
+    "country": "Japan",
+    "official_domains": [
+      "kyushu-u.ac.jp"
+    ],
+    "start_urls": [
+      "http://www.kyushu-u.ac.jp/english"
+    ],
+    "notes": "QS World University Rankings 2027 rank 171 (display position 171); official homepage discovered via ROR https://ror.org/00p4k0j84. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "chalmers-university-of-technology",
+    "name": "Chalmers University of Technology",
+    "region": "SE",
+    "country": "Sweden",
+    "official_domains": [
+      "chalmers.se"
+    ],
+    "start_urls": [
+      "https://www.chalmers.se/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =174 (display position 174); official homepage discovered via ROR https://ror.org/040wg7k59. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "queen-s-university-belfast",
+    "name": "Queen's University Belfast",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "qub.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.qub.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =174 (display position 176); official homepage discovered via ROR https://ror.org/00hswnk62. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "national-yang-ming-chiao-tung-university",
+    "name": "National Yang Ming Chiao Tung University (NYCU Taiwan)",
+    "region": "TW",
+    "country": "Taiwan",
+    "official_domains": [
+      "nycu.edu.tw"
+    ],
+    "start_urls": [
+      "https://www.nycu.edu.tw/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =177 (display position 178); official homepage discovered via ROR https://ror.org/00se2k293. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-cape-town",
+    "name": "University of Cape Town",
+    "region": "ZA",
+    "country": "South Africa",
+    "official_domains": [
+      "uct.ac.za"
+    ],
+    "start_urls": [
+      "https://uct.ac.za/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 184 (display position 184); official homepage discovered via ROR https://ror.org/03p74gp79. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "technische-universitat-dresden",
+    "name": "Technische Universität Dresden",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "tu-dresden.de"
+    ],
+    "start_urls": [
+      "https://tu-dresden.de/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =185 (display position 185); official homepage discovered via ROR https://ror.org/042aqky30. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universidad-de-chile",
+    "name": "Universidad de Chile",
+    "region": "CL",
+    "country": "Chile",
+    "official_domains": [
+      "uchile.cl"
+    ],
+    "start_urls": [
+      "http://www.uchile.cl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =185 (display position 186); official homepage discovered via ROR https://ror.org/047gc3g35. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "harbin-institute-of-technology",
+    "name": "Harbin Institute of Technology",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "hit.edu.cn"
+    ],
+    "start_urls": [
+      "https://www.hit.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 190 (display position 190); official homepage discovered via ROR https://ror.org/01yqg2h08. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "national-cheng-kung-university",
+    "name": "National Cheng Kung University (NCKU)",
+    "region": "TW",
+    "country": "Taiwan",
+    "official_domains": [
+      "web.ncku.edu.tw"
+    ],
+    "start_urls": [
+      "http://web.ncku.edu.tw/bin/home.php"
+    ],
+    "notes": "QS World University Rankings 2027 rank =191 (display position 191); official homepage discovered via ROR https://ror.org/01b8kcc49. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "technische-universitat-wien",
+    "name": "Technische Universität Wien",
+    "region": "AT",
+    "country": "Austria",
+    "official_domains": [
+      "tuwien.at"
+    ],
+    "start_urls": [
+      "https://www.tuwien.at/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =191 (display position 192); official homepage discovered via ROR https://ror.org/04d836q62. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universite-catholique-de-louvain",
+    "name": "Université catholique de Louvain (UCLouvain)",
+    "region": "BE",
+    "country": "Belgium",
+    "official_domains": [
+      "uclouvain.be"
+    ],
+    "start_urls": [
+      "https://uclouvain.be/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =196 (display position 196); official homepage discovered via ROR https://ror.org/02495e989. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "waseda-university",
+    "name": "Waseda University",
+    "region": "JP",
+    "country": "Japan",
+    "official_domains": [
+      "waseda.jp"
+    ],
+    "start_urls": [
+      "https://www.waseda.jp/top"
+    ],
+    "notes": "QS World University Rankings 2027 rank =201 (display position 202); official homepage discovered via ROR https://ror.org/00ntfnx83. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universita-di-padova",
+    "name": "Università di Padova",
+    "region": "IT",
+    "country": "Italy",
+    "official_domains": [
+      "unipd.it"
+    ],
+    "start_urls": [
+      "https://www.unipd.it/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 204 (display position 204); official homepage discovered via ROR https://ror.org/00240q980. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "indian-institute-of-technology-kharagpur",
+    "name": "Indian Institute of Technology Kharagpur (IIT-KGP)",
+    "region": "IN",
+    "country": "India",
+    "official_domains": [
+      "iitkgp.ac.in"
+    ],
+    "start_urls": [
+      "http://www.iitkgp.ac.in/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 205 (display position 205); official homepage discovered via ROR https://ror.org/03w5sq511. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "gadjah-mada-university",
+    "name": "Gadjah Mada University",
+    "region": "ID",
+    "country": "Indonesia",
+    "official_domains": [
+      "ugm.ac.id"
+    ],
+    "start_urls": [
+      "https://ugm.ac.id/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =206 (display position 206); official homepage discovered via ROR https://ror.org/03ke6d638. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "politecnico-di-torino",
+    "name": "Politecnico di Torino",
+    "region": "IT",
+    "country": "Italy",
+    "official_domains": [
+      "polito.it"
+    ],
+    "start_urls": [
+      "https://www.polito.it/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =206 (display position 207); official homepage discovered via ROR https://ror.org/00bgk9508. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "tel-aviv-university",
+    "name": "Tel Aviv University",
+    "region": "IL",
+    "country": "Israel",
+    "official_domains": [
+      "english.tau.ac.il"
+    ],
+    "start_urls": [
+      "http://english.tau.ac.il/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 208 (display position 208); official homepage discovered via ROR https://ror.org/04mhzgx49. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "rheinische-friedrich-wilhelms-universitat-bonn",
+    "name": "Rheinische Friedrich-Wilhelms-Universität Bonn",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "uni-bonn.de"
+    ],
+    "start_urls": [
+      "https://www.uni-bonn.de/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =209 (display position 209); official homepage discovered via ROR https://ror.org/041nas322. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universitat-hamburg",
+    "name": "Universität Hamburg",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "uni-hamburg.de"
+    ],
+    "start_urls": [
+      "http://www.uni-hamburg.de/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =209 (display position 210); official homepage discovered via ROR https://ror.org/00g30e956. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universitat-autonoma-de-barcelona",
+    "name": "Universitat Autònoma de Barcelona",
+    "region": "ES",
+    "country": "Spain",
+    "official_domains": [
+      "uab.cat"
+    ],
+    "start_urls": [
+      "https://www.uab.cat/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 211 (display position 211); official homepage discovered via ROR https://ror.org/052g8jq94. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "hamad-bin-khalifa-university",
+    "name": "Hamad Bin Khalifa University (HBKU)",
+    "region": "QA",
+    "country": "Qatar",
+    "official_domains": [
+      "hbku.edu.qa"
+    ],
+    "start_urls": [
+      "http://www.hbku.edu.qa/en"
+    ],
+    "notes": "QS World University Rankings 2027 rank =213 (display position 213); official homepage discovered via ROR https://ror.org/03eyq4y97. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "keio-university",
+    "name": "Keio University",
+    "region": "JP",
+    "country": "Japan",
+    "official_domains": [
+      "keio.ac.jp"
+    ],
+    "start_urls": [
+      "https://www.keio.ac.jp/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =213 (display position 214); official homepage discovered via ROR https://ror.org/02kn6nx58. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "united-arab-emirates-university",
+    "name": "United Arab Emirates University",
+    "region": "AE",
+    "country": "United Arab Emirates",
+    "official_domains": [
+      "uaeu.ac.ae"
+    ],
+    "start_urls": [
+      "https://www.uaeu.ac.ae/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 217 (display position 217); official homepage discovered via ROR https://ror.org/01km6p862. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "friedrich-alexander-universitat-erlangen-nurnberg",
+    "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "fau.de"
+    ],
+    "start_urls": [
+      "https://www.fau.de/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =218 (display position 218); official homepage discovered via ROR https://ror.org/00f7hpc57. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "the-hebrew-university-of-jerusalem",
+    "name": "The Hebrew University of Jerusalem",
+    "region": "IL",
+    "country": "Israel",
+    "official_domains": [
+      "new.huji.ac.il"
+    ],
+    "start_urls": [
+      "http://new.huji.ac.il/en"
+    ],
+    "notes": "QS World University Rankings 2027 rank =218 (display position 219); official homepage discovered via ROR https://ror.org/03qxff017. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-college-cork",
+    "name": "University College Cork",
+    "region": "IE",
+    "country": "Ireland",
+    "official_domains": [
+      "ucc.ie"
+    ],
+    "start_urls": [
+      "https://www.ucc.ie/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 220 (display position 220); official homepage discovered via ROR https://ror.org/03265fv13. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "indian-institute-of-science-bangalore",
+    "name": "Indian Institute of Science (IISc) Bangalore",
+    "region": "IN",
+    "country": "India",
+    "official_domains": [
+      "iisc.ernet.in"
+    ],
+    "start_urls": [
+      "http://www.iisc.ernet.in/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =221 (display position 221); official homepage discovered via ROR https://ror.org/04dese585. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "indian-institute-of-technology-kanpur",
+    "name": "Indian Institute of Technology Kanpur (IITK)",
+    "region": "IN",
+    "country": "India",
+    "official_domains": [
+      "iitk.ac.in"
+    ],
+    "start_urls": [
+      "https://www.iitk.ac.in/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =221 (display position 222); official homepage discovered via ROR https://ror.org/05pjsgx75. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "american-university-of-beirut",
+    "name": "American University of Beirut (AUB)",
+    "region": "LB",
+    "country": "Lebanon",
+    "official_domains": [
+      "aub.edu.lb"
+    ],
+    "start_urls": [
+      "https://aub.edu.lb/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =223 (display position 223); official homepage discovered via ROR https://ror.org/04pznsd21. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universidad-autonoma-de-madrid",
+    "name": "Universidad Autónoma de Madrid",
+    "region": "ES",
+    "country": "Spain",
+    "official_domains": [
+      "uam.es"
+    ],
+    "start_urls": [
+      "https://www.uam.es/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 226 (display position 226); official homepage discovered via ROR https://ror.org/01cby8j38. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "eberhard-karls-universitat-tubingen",
+    "name": "Eberhard Karls Universität Tübingen",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "uni-tuebingen.de"
+    ],
+    "start_urls": [
+      "https://www.uni-tuebingen.de/en/university.html"
+    ],
+    "notes": "QS World University Rankings 2027 rank =230 (display position 230); official homepage discovered via ROR https://ror.org/03a1kwz48. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-lausanne",
+    "name": "University of Lausanne",
+    "region": "CH",
+    "country": "Switzerland",
+    "official_domains": [
+      "unil.ch"
+    ],
+    "start_urls": [
+      "https://www.unil.ch/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =233 (display position 234); official homepage discovered via ROR https://ror.org/019whta54. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "ecole-normale-superieure-de-lyon",
+    "name": "École Normale Supérieure de Lyon",
+    "region": "FR",
+    "country": "France",
+    "official_domains": [
+      "ens-lyon.eu"
+    ],
+    "start_urls": [
+      "http://www.ens-lyon.eu/ecole-normale-superieure-de-lyon-accueil-77247.kjsp"
+    ],
+    "notes": "QS World University Rankings 2027 rank =235 (display position 235); official homepage discovered via ROR https://ror.org/04zmssz18. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "beijing-normal-university",
+    "name": "Beijing Normal University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "bnu.edu.cn"
+    ],
+    "start_urls": [
+      "https://www.bnu.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =237 (display position 237); official homepage discovered via ROR https://ror.org/022k4wk35. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-lisbon",
+    "name": "University of Lisbon",
+    "region": "PT",
+    "country": "Portugal",
+    "official_domains": [
+      "ulisboa.pt"
+    ],
+    "start_urls": [
+      "https://www.ulisboa.pt/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =237 (display position 238); official homepage discovered via ROR https://ror.org/01c27hj86. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "central-european-university",
+    "name": "Central European University",
+    "region": "AT",
+    "country": "Austria",
+    "official_domains": [
+      "ceu.edu"
+    ],
+    "start_urls": [
+      "https://www.ceu.edu/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 239 (display position 239); official homepage discovered via ROR https://ror.org/02zx40v98. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "queensland-university-of-technology",
+    "name": "Queensland University of Technology (QUT)",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "qut.edu.au"
+    ],
+    "start_urls": [
+      "https://www.qut.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 240 (display position 240); official homepage discovered via ROR https://ror.org/03pnv4752. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "la-trobe-university",
+    "name": "La Trobe University",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "latrobe.edu.au"
+    ],
+    "start_urls": [
+      "http://www.latrobe.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =241 (display position 241); official homepage discovered via ROR https://ror.org/01rxfrp27. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "beijing-institute-of-technology",
+    "name": "Beijing Institute of Technology",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "bit.edu.cn"
+    ],
+    "start_urls": [
+      "https://bit.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 243 (display position 243); official homepage discovered via ROR https://ror.org/01skt4w74. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "the-university-of-newcastle-australia",
+    "name": "The University of Newcastle, Australia (UON)",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "newcastle.edu.au"
+    ],
+    "start_urls": [
+      "https://www.newcastle.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 244 (display position 244); official homepage discovered via ROR https://ror.org/00eae9z71. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "albert-ludwigs-universitaet-freiburg",
+    "name": "Albert-Ludwigs-Universitaet Freiburg",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "uni-freiburg.de"
+    ],
+    "start_urls": [
+      "https://www.uni-freiburg.de/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 245 (display position 245); official homepage discovered via ROR https://ror.org/0245cg223. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universite-paris-1-pantheon-sorbonne",
+    "name": "Université Paris 1 Panthéon-Sorbonne",
+    "region": "FR",
+    "country": "France",
+    "official_domains": [
+      "pantheonsorbonne.fr"
+    ],
+    "start_urls": [
+      "https://www.pantheonsorbonne.fr/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =246 (display position 246); official homepage discovered via ROR https://ror.org/002t25c44. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universite-libre-de-bruxelles",
+    "name": "Universite libre de Bruxelles",
+    "region": "BE",
+    "country": "Belgium",
+    "official_domains": [
+      "ulb.be"
+    ],
+    "start_urls": [
+      "https://www.ulb.be/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 248 (display position 248); official homepage discovered via ROR https://ror.org/01r9htc13. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "technical-university-of-darmstadt",
+    "name": "Technical University of Darmstadt",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "tu-darmstadt.de"
+    ],
+    "start_urls": [
+      "https://www.tu-darmstadt.de/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 250 (display position 250); official homepage discovered via ROR https://ror.org/05n911h24. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "american-university-of-sharjah",
+    "name": "American University of Sharjah",
+    "region": "AE",
+    "country": "United Arab Emirates",
+    "official_domains": [
+      "aus.edu"
+    ],
+    "start_urls": [
+      "https://www.aus.edu/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =258 (display position 258); official homepage discovered via ROR https://ror.org/001g2fj96. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "sun-yat-sen-university",
+    "name": "Sun Yat-sen University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "sysu.edu.cn"
+    ],
+    "start_urls": [
+      "https://www.sysu.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =258 (display position 259); official homepage discovered via ROR https://ror.org/0064kty71. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universiti-teknologi-petronas",
+    "name": "Universiti Teknologi PETRONAS (UTP)",
+    "region": "MY",
+    "country": "Malaysia",
+    "official_domains": [
+      "utp.edu.my"
+    ],
+    "start_urls": [
+      "http://www.utp.edu.my/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =261 (display position 261); official homepage discovered via ROR https://ror.org/048g2sh07. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universitat-pompeu-fabra",
+    "name": "Universitat Pompeu Fabra (Barcelona)",
+    "region": "ES",
+    "country": "Spain",
+    "official_domains": [
+      "upf.edu"
+    ],
+    "start_urls": [
+      "https://www.upf.edu/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 263 (display position 263); official homepage discovered via ROR https://ror.org/04n0g0b29. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "norwegian-university-of-science-and-technology",
+    "name": "Norwegian University of Science And Technology",
+    "region": "NO",
+    "country": "Norway",
+    "official_domains": [
+      "ntnu.no",
+      "ntnu.edu"
+    ],
+    "start_urls": [
+      "https://www.ntnu.edu/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 264 (display position 264); official homepage discovered via ROR https://ror.org/05xg72x27. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "taylor-s-university",
+    "name": "Taylor's University",
+    "region": "MY",
+    "country": "Malaysia",
+    "official_domains": [
+      "university.taylors.edu.my"
+    ],
+    "start_urls": [
+      "http://university.taylors.edu.my/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 272 (display position 272); official homepage discovered via ROR https://ror.org/0498pcx51. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universidade-estadual-de-campinas",
+    "name": "Universidade Estadual de Campinas (Unicamp)",
+    "region": "BR",
+    "country": "Brazil",
+    "official_domains": [
+      "unicamp.br"
+    ],
+    "start_urls": [
+      "https://www.unicamp.br/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =277 (display position 277); official homepage discovered via ROR https://ror.org/04wffgt70. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-navarra",
+    "name": "University of Navarra",
+    "region": "ES",
+    "country": "Spain",
+    "official_domains": [
+      "unav.edu"
+    ],
+    "start_urls": [
+      "https://www.unav.edu/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =279 (display position 280); official homepage discovered via ROR https://ror.org/02rxc7m23. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-southern-denmark",
+    "name": "University of Southern Denmark (SDU)",
+    "region": "DK",
+    "country": "Denmark",
+    "official_domains": [
+      "sdu.dk"
+    ],
+    "start_urls": [
+      "https://www.sdu.dk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =283 (display position 286); official homepage discovered via ROR https://ror.org/03yrrjy16. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "institut-teknologi-bandung",
+    "name": "Institut Teknologi Bandung (ITB)",
+    "region": "ID",
+    "country": "Indonesia",
+    "official_domains": [
+      "itb.ac.id"
+    ],
+    "start_urls": [
+      "http://www.itb.ac.id/en"
+    ],
+    "notes": "QS World University Rankings 2027 rank 287 (display position 287); official homepage discovered via ROR https://ror.org/00apj8t60. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "swinburne-university-of-technology",
+    "name": "Swinburne University of Technology",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "swinburne.edu.au"
+    ],
+    "start_urls": [
+      "https://www.swinburne.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 291 (display position 291); official homepage discovered via ROR https://ror.org/031rekg67. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-johannesburg",
+    "name": "University of Johannesburg",
+    "region": "ZA",
+    "country": "South Africa",
+    "official_domains": [
+      "uj.ac.za"
+    ],
+    "start_urls": [
+      "https://www.uj.ac.za/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 292 (display position 292); official homepage discovered via ROR https://ror.org/04z6c2n17. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universidad-nacional-de-colombia",
+    "name": "Universidad Nacional de Colombia",
+    "region": "CO",
+    "country": "Colombia",
+    "official_domains": [
+      "unal.edu.co"
+    ],
+    "start_urls": [
+      "https://unal.edu.co/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =293 (display position 293); official homepage discovered via ROR https://ror.org/059yx9a68. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "vrije-universiteit-brussel",
+    "name": "Vrije Universiteit Brussel (VUB)",
+    "region": "BE",
+    "country": "Belgium",
+    "official_domains": [
+      "vub.ac.be"
+    ],
+    "start_urls": [
+      "http://www.vub.ac.be/en"
+    ],
+    "notes": "QS World University Rankings 2027 rank 295 (display position 295); official homepage discovered via ROR https://ror.org/006e5kg04. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "xian-jiaotong-university",
+    "name": "Xi’an Jiaotong University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "xjtu.edu.cn"
+    ],
+    "start_urls": [
+      "https://www.xjtu.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =296 (display position 297); official homepage discovered via ROR https://ror.org/017zhmm22. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "ulsan-national-institute-of-science-and-technology",
+    "name": "Ulsan National Institute of Science and Technology (UNIST)",
+    "region": "KR",
+    "country": "South Korea",
+    "official_domains": [
+      "unist.ac.kr"
+    ],
+    "start_urls": [
+      "https://www.unist.ac.kr/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 299 (display position 299); official homepage discovered via ROR https://ror.org/017cjz748. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "delft-university-of-technology",
+    "name": "Delft University of Technology",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "tudelft.nl"
+    ],
+    "start_urls": [
+      "https://www.tudelft.nl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 48 (display position 48); official homepage discovered via ROR https://ror.org/02e2c7k09. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "erasmus-university-rotterdam",
+    "name": "Erasmus University Rotterdam",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "eur.nl"
+    ],
+    "start_urls": [
+      "https://www.eur.nl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 148 (display position 148); official homepage discovered via ROR https://ror.org/057w15z03. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "eindhoven-university-of-technology",
+    "name": "Eindhoven University of Technology",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "tue.nl"
+    ],
+    "start_urls": [
+      "https://www.tue.nl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 152 (display position 152); official homepage discovered via ROR https://ror.org/02c2kyt77. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "wageningen-university-and-research",
+    "name": "Wageningen University & Research",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "wur.nl"
+    ],
+    "start_urls": [
+      "https://www.wur.nl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 154 (display position 154); official homepage discovered via ROR https://ror.org/04qw24q55. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "vrije-universiteit-amsterdam",
+    "name": "Vrije Universiteit Amsterdam",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "vu.nl"
+    ],
+    "start_urls": [
+      "https://vu.nl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =185 (display position 187); official homepage discovered via ROR https://ror.org/008xxew50. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "tecnologico-de-monterrey",
+    "name": "Tecnológico de Monterrey",
+    "region": "MX",
+    "country": "Mexico",
+    "official_domains": [
+      "tec.mx"
+    ],
+    "start_urls": [
+      "https://tec.mx/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 188 (display position 188); official homepage discovered via ROR https://ror.org/03ayjn504. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "complutense-university-of-madrid",
+    "name": "Complutense University of Madrid",
+    "region": "ES",
+    "country": "Spain",
+    "official_domains": [
+      "ucm.es"
+    ],
+    "start_urls": [
+      "https://www.ucm.es/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 199 (display position 199); official homepage discovered via ROR https://ror.org/02p0gd045. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "victoria-university-of-wellington",
+    "name": "Victoria University of Wellington",
+    "region": "NZ",
+    "country": "New Zealand",
+    "official_domains": [
+      "wgtn.ac.nz"
+    ],
+    "start_urls": [
+      "https://www.wgtn.ac.nz/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =241 (display position 242); official homepage discovered via ROR https://ror.org/0040r6f76. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "istanbul-technical-university",
+    "name": "Istanbul Technical University",
+    "region": "TR",
+    "country": "Türkiye",
+    "official_domains": [
+      "itu.edu.tr"
+    ],
+    "start_urls": [
+      "https://www.itu.edu.tr/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =279 (display position 279); official homepage discovered via ROR https://ror.org/059636586. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "trinity-college-dublin",
+    "name": "Trinity College Dublin, The University of Dublin",
+    "region": "IE",
+    "country": "Ireland",
+    "official_domains": [
+      "tcd.ie"
+    ],
+    "start_urls": [
+      "https://www.tcd.ie/study/undergraduate/",
+      "https://www.tcd.ie/study/apply/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 75 (display position 75); Official Trinity undergraduate and study application pages manually verified. Review current programme-specific requirements before final advice."
+  },
+  {
+    "id": "universidad-de-los-andes-colombia",
+    "name": "Universidad de los Andes - Colombia",
+    "region": "CO",
+    "country": "Colombia",
+    "official_domains": [
+      "uniandes.edu.co"
+    ],
+    "start_urls": [
+      "https://www.uniandes.edu.co/",
+      "https://aspirantes.uniandes.edu.co/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =233 (display position 233); Official Uniandes institutional and admissions pages manually verified. Review current programme-specific requirements before final advice."
+  },
+  {
+    "id": "university-of-canterbury",
+    "name": "University of Canterbury | Te Whare Wānanga o Waitaha",
+    "region": "NZ",
+    "country": "New Zealand",
+    "official_domains": [
+      "canterbury.ac.nz"
+    ],
+    "start_urls": [
+      "https://www.canterbury.ac.nz/study/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 257 (display position 257); Official University of Canterbury study page manually verified. Review current programme-specific requirements before final advice."
+  },
+  {
+    "id": "peking-university",
+    "name": "Peking University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "pku.edu.cn"
+    ],
+    "start_urls": [
+      "https://www.pku.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 13 (display position 13); official homepage discovered via ROR https://ror.org/02v51f717. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "tsinghua-university",
+    "name": "Tsinghua University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "tsinghua.edu.cn"
+    ],
+    "start_urls": [
+      "https://www.tsinghua.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 14 (display position 14); official homepage discovered via ROR https://ror.org/03cve4549. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "fudan-university",
+    "name": "Fudan University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "fudan.edu.cn"
+    ],
+    "start_urls": [
+      "https://fudan.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 26 (display position 26); official homepage discovered via ROR https://ror.org/013q1eq08. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "mcgill-university",
+    "name": "McGill University",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "mcgill.ca"
+    ],
+    "start_urls": [
+      "https://www.mcgill.ca/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 30 (display position 30); official homepage discovered via ROR https://ror.org/01pxwe438. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universite-psl",
+    "name": "Université PSL",
+    "region": "FR",
+    "country": "France",
+    "official_domains": [
+      "psl.eu"
+    ],
+    "start_urls": [
+      "https://psl.eu/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 34 (display position 34); official homepage discovered via ROR https://ror.org/013cjyk83. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "yonsei-university",
+    "name": "Yonsei University",
+    "region": "KR",
+    "country": "South Korea",
+    "official_domains": [
+      "yonsei.ac.kr"
+    ],
+    "start_urls": [
+      "https://www.yonsei.ac.kr/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 42 (display position 42); official homepage discovered via ROR https://ror.org/01wjejq96. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universiti-malaya",
+    "name": "Universiti Malaya (UM)",
+    "region": "MY",
+    "country": "Malaysia",
+    "official_domains": [
+      "um.edu.my"
+    ],
+    "start_urls": [
+      "https://www.um.edu.my/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 56 (display position 56); official homepage discovered via ROR https://ror.org/00rzspn62. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-amsterdam",
+    "name": "University of Amsterdam",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "uva.nl"
+    ],
+    "start_urls": [
+      "https://www.uva.nl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 60 (display position 60); official homepage discovered via ROR https://ror.org/04dkp9463. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "the-university-of-auckland",
+    "name": "The University of Auckland",
+    "region": "NZ",
+    "country": "New Zealand",
+    "official_domains": [
+      "auckland.ac.nz"
+    ],
+    "start_urls": [
+      "https://www.auckland.ac.nz/en.html"
+    ],
+    "notes": "QS World University Rankings 2027 rank 67 (display position 67); official homepage discovered via ROR https://ror.org/03b94tp07. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-birmingham",
+    "name": "University of Birmingham",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "birmingham.ac.uk"
+    ],
+    "start_urls": [
+      "http://www.birmingham.ac.uk/index.aspx"
+    ],
+    "notes": "QS World University Rankings 2027 rank =68 (display position 69); official homepage discovered via ROR https://ror.org/03angcq70. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "lund-university",
+    "name": "Lund University",
+    "region": "SE",
+    "country": "Sweden",
+    "official_domains": [
+      "lu.se"
+    ],
+    "start_urls": [
+      "https://www.lu.se/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 71 (display position 71); official homepage discovered via ROR https://ror.org/012a77v79. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "sorbonne-university",
+    "name": "Sorbonne University",
+    "region": "FR",
+    "country": "France",
+    "official_domains": [
+      "sorbonne-universite.fr"
+    ],
+    "start_urls": [
+      "https://www.sorbonne-universite.fr/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 73 (display position 73); official homepage discovered via ROR https://ror.org/02en5vm52. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "adelaide-university",
+    "name": "Adelaide University",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "adelaide.edu.au"
+    ],
+    "start_urls": [
+      "https://adelaide.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 79 (display position 79); official homepage discovered via ROR https://ror.org/028g18b61. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-glasgow",
+    "name": "University of Glasgow",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "gla.ac.uk"
+    ],
+    "start_urls": [
+      "http://www.gla.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 80 (display position 80); official homepage discovered via ROR https://ror.org/00vtgdb53. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "the-university-of-sheffield",
+    "name": "The University of Sheffield",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "sheffield.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.sheffield.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =82 (display position 83); official homepage discovered via ROR https://ror.org/05krs5044. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "durham-university",
+    "name": "Durham University",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "dur.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.dur.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 85 (display position 85); official homepage discovered via ROR https://ror.org/01v29qb04. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "uppsala-university",
+    "name": "Uppsala University",
+    "region": "SE",
+    "country": "Sweden",
+    "official_domains": [
+      "uu.se"
+    ],
+    "start_urls": [
+      "https://www.uu.se/en"
+    ],
+    "notes": "QS World University Rankings 2027 rank =87 (display position 89); official homepage discovered via ROR https://ror.org/048a87296. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "nanjing-university",
+    "name": "Nanjing University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "nju.edu.cn"
+    ],
+    "start_urls": [
+      "http://www.nju.edu.cn/english"
+    ],
+    "notes": "QS World University Rankings 2027 rank =90 (display position 90); official homepage discovered via ROR https://ror.org/01rxvg760. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-copenhagen",
+    "name": "University of Copenhagen",
+    "region": "DK",
+    "country": "Denmark",
+    "official_domains": [
+      "ku.dk"
+    ],
+    "start_urls": [
+      "https://www.ku.dk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =90 (display position 91); official homepage discovered via ROR https://ror.org/035b05819. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "the-university-of-osaka",
+    "name": "The University of Osaka",
+    "region": "JP",
+    "country": "Japan",
+    "official_domains": [
+      "osaka-u.ac.jp"
+    ],
+    "start_urls": [
+      "https://www.osaka-u.ac.jp/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 95 (display position 95); official homepage discovered via ROR https://ror.org/035t8zc32. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-alberta",
+    "name": "University of Alberta",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "ualberta.ca"
+    ],
+    "start_urls": [
+      "https://www.ualberta.ca/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 96 (display position 96); official homepage discovered via ROR https://ror.org/0160cpw27. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "tohoku-university",
+    "name": "Tohoku University",
+    "region": "JP",
+    "country": "Japan",
+    "official_domains": [
+      "tohoku.ac.jp"
+    ],
+    "start_urls": [
+      "http://www.tohoku.ac.jp/en"
+    ],
+    "notes": "QS World University Rankings 2027 rank 102 (display position 103); official homepage discovered via ROR https://ror.org/01dq60k83. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-southampton",
+    "name": "University of Southampton",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "southampton.ac.uk"
+    ],
+    "start_urls": [
+      "http://www.southampton.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =111 (display position 113); official homepage discovered via ROR https://ror.org/01ryk1543. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-waterloo",
+    "name": "University of Waterloo",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "uwaterloo.ca"
+    ],
+    "start_urls": [
+      "https://uwaterloo.ca/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =113 (display position 114); official homepage discovered via ROR https://ror.org/01aff2v68. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "utrecht-university",
+    "name": "Utrecht University",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "uu.nl"
+    ],
+    "start_urls": [
+      "https://www.uu.nl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =113 (display position 115); official homepage discovered via ROR https://ror.org/04pp8hn57. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "leiden-university",
+    "name": "Leiden University",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "leiden.edu"
+    ],
+    "start_urls": [
+      "http://www.leiden.edu/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =119 (display position 119); official homepage discovered via ROR https://ror.org/027bh9e22. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "pontificia-universidad-catolica-de-chile",
+    "name": "Pontificia Universidad Católica de Chile (UC)",
+    "region": "CL",
+    "country": "Chile",
+    "official_domains": [
+      "uc.cl"
+    ],
+    "start_urls": [
+      "http://www.uc.cl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =119 (display position 120); official homepage discovered via ROR https://ror.org/04teye511. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "rmit-university",
+    "name": "RMIT University",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "rmit.edu.au"
+    ],
+    "start_urls": [
+      "https://www.rmit.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =119 (display position 121); official homepage discovered via ROR https://ror.org/04ttjf776. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-bath",
+    "name": "University of Bath",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "bath.ac.uk"
+    ],
+    "start_urls": [
+      "http://www.bath.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 125 (display position 125); official homepage discovered via ROR https://ror.org/002h8g185. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "aalto-university",
+    "name": "Aalto University",
+    "region": "FI",
+    "country": "Finland",
+    "official_domains": [
+      "aalto.fi"
+    ],
+    "start_urls": [
+      "https://www.aalto.fi/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =126 (display position 126); official homepage discovered via ROR https://ror.org/020hwjq30. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "aarhus-university",
+    "name": "Aarhus University",
+    "region": "DK",
+    "country": "Denmark",
+    "official_domains": [
+      "au.dk"
+    ],
+    "start_urls": [
+      "https://www.au.dk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =128 (display position 128); official homepage discovered via ROR https://ror.org/01aj84f44. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universiti-kebangsaan-malaysia",
+    "name": "Universiti Kebangsaan Malaysia (UKM)",
+    "region": "MY",
+    "country": "Malaysia",
+    "official_domains": [
+      "ukm.edu.my",
+      "ukm.my"
+    ],
+    "start_urls": [
+      "https://www.ukm.my/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 130 (display position 130); official homepage discovered via ROR https://ror.org/00bw8d226. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-oslo",
+    "name": "University of Oslo",
+    "region": "NO",
+    "country": "Norway",
+    "official_domains": [
+      "uio.no"
+    ],
+    "start_urls": [
+      "http://www.uio.no/english"
+    ],
+    "notes": "QS World University Rankings 2027 rank =131 (display position 131); official homepage discovered via ROR https://ror.org/01xtthb56. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-exeter",
+    "name": "University of Exeter",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "exeter.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.exeter.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 136 (display position 136); official homepage discovered via ROR https://ror.org/03yghzc09. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-vienna",
+    "name": "University of Vienna",
+    "region": "AT",
+    "country": "Austria",
+    "official_domains": [
+      "univie.ac.at"
+    ],
+    "start_urls": [
+      "https://www.univie.ac.at/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =140 (display position 141); official homepage discovered via ROR https://ror.org/03prydq77. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "western-university",
+    "name": "Western University",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "uwo.ca"
+    ],
+    "start_urls": [
+      "https://uwo.ca/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =142 (display position 144); official homepage discovered via ROR https://ror.org/02grkyz14. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "tongji-university",
+    "name": "Tongji University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "tongji.edu.cn"
+    ],
+    "start_urls": [
+      "https://www.tongji.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 146 (display position 146); official homepage discovered via ROR https://ror.org/03rc6as71. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "khalifa-university",
+    "name": "Khalifa University",
+    "region": "AE",
+    "country": "United Arab Emirates",
+    "official_domains": [
+      "ku.ac.ae"
+    ],
+    "start_urls": [
+      "https://www.ku.ac.ae/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 147 (display position 147); official homepage discovered via ROR https://ror.org/05hffr360. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "newcastle-university",
+    "name": "Newcastle University",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "ncl.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.ncl.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 149 (display position 149); official homepage discovered via ROR https://ror.org/01kj2bm70. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "ghent-university",
+    "name": "Ghent University",
+    "region": "BE",
+    "country": "Belgium",
+    "official_domains": [
+      "ugent.be"
+    ],
+    "start_urls": [
+      "https://www.ugent.be/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =150 (display position 150); official homepage discovered via ROR https://ror.org/00cv9y106. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-basel",
+    "name": "University of Basel",
+    "region": "CH",
+    "country": "Switzerland",
+    "official_domains": [
+      "unibas.ch"
+    ],
+    "start_urls": [
+      "https://www.unibas.ch/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =150 (display position 151); official homepage discovered via ROR https://ror.org/02s6k3f65. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "hanyang-university",
+    "name": "Hanyang University",
+    "region": "KR",
+    "country": "South Korea",
+    "official_domains": [
+      "hanyang.ac.kr"
+    ],
+    "start_urls": [
+      "http://www.hanyang.ac.kr/english"
+    ],
+    "notes": "QS World University Rankings 2027 rank 155 (display position 155); official homepage discovered via ROR https://ror.org/046865y68. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "nagoya-university",
+    "name": "Nagoya University",
+    "region": "JP",
+    "country": "Japan",
+    "official_domains": [
+      "en.nagoya-u.ac.jp"
+    ],
+    "start_urls": [
+      "http://en.nagoya-u.ac.jp/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 156 (display position 156); official homepage discovered via ROR https://ror.org/04chrp450. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-groningen",
+    "name": "University of Groningen",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "rug.nl"
+    ],
+    "start_urls": [
+      "https://www.rug.nl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 157 (display position 157); official homepage discovered via ROR https://ror.org/012p63287. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "lancaster-university",
+    "name": "Lancaster University",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "lancaster.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.lancaster.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 164 (display position 164); official homepage discovered via ROR https://ror.org/04f2nsd36. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "stockholm-university",
+    "name": "Stockholm University",
+    "region": "SE",
+    "country": "Sweden",
+    "official_domains": [
+      "su.se"
+    ],
+    "start_urls": [
+      "https://www.su.se/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 167 (display position 167); official homepage discovered via ROR https://ror.org/05f0yaq80. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-geneva",
+    "name": "University of Geneva",
+    "region": "CH",
+    "country": "Switzerland",
+    "official_domains": [
+      "unige.ch"
+    ],
+    "start_urls": [
+      "https://www.unige.ch/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 168 (display position 168); official homepage discovered via ROR https://ror.org/01swzsf04. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "mcmaster-university",
+    "name": "McMaster University",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "mcmaster.ca"
+    ],
+    "start_urls": [
+      "https://www.mcmaster.ca/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =174 (display position 175); official homepage discovered via ROR https://ror.org/02fa3aq29. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "al-farabi-kazakh-national-university",
+    "name": "Al-Farabi Kazakh National University",
+    "region": "KZ",
+    "country": "Kazakhstan",
+    "official_domains": [
+      "farabi.university"
+    ],
+    "start_urls": [
+      "https://farabi.university/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =177 (display position 177); official homepage discovered via ROR https://ror.org/03q0vrn42. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "cardiff-university",
+    "name": "Cardiff University",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "cardiff.ac.uk"
+    ],
+    "start_urls": [
+      "http://www.cardiff.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =179 (display position 179); official homepage discovered via ROR https://ror.org/03kk7td41. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "hokkaido-university",
+    "name": "Hokkaido University",
+    "region": "JP",
+    "country": "Japan",
+    "official_domains": [
+      "global.hokudai.ac.jp"
+    ],
+    "start_urls": [
+      "https://www.global.hokudai.ac.jp/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =179 (display position 180); official homepage discovered via ROR https://ror.org/02e16g702. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "curtin-university",
+    "name": "Curtin University",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "curtin.edu.au"
+    ],
+    "start_urls": [
+      "https://www.curtin.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 189 (display position 189); official homepage discovered via ROR https://ror.org/02n415q13. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universitas-indonesia",
+    "name": "Universitas Indonesia",
+    "region": "ID",
+    "country": "Indonesia",
+    "official_domains": [
+      "ui.ac.id"
+    ],
+    "start_urls": [
+      "http://www.ui.ac.id/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =191 (display position 193); official homepage discovered via ROR https://ror.org/0116zj450. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-bern",
+    "name": "University of Bern",
+    "region": "CH",
+    "country": "Switzerland",
+    "official_domains": [
+      "unibe.ch"
+    ],
+    "start_urls": [
+      "https://www.unibe.ch/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =191 (display position 194); official homepage discovered via ROR https://ror.org/02k7v4d05. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-wollongong",
+    "name": "University of Wollongong",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "uow.edu.au"
+    ],
+    "start_urls": [
+      "https://www.uow.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 195 (display position 195); official homepage discovered via ROR https://ror.org/00jtmb277. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-reading",
+    "name": "University of Reading",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "reading.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.reading.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =196 (display position 197); official homepage discovered via ROR https://ror.org/05v62cm79. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-otago",
+    "name": "University of Otago",
+    "region": "NZ",
+    "country": "New Zealand",
+    "official_domains": [
+      "otago.ac.nz"
+    ],
+    "start_urls": [
+      "http://www.otago.ac.nz/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 198 (display position 198); official homepage discovered via ROR https://ror.org/01jmxt844. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "king-abdulaziz-university",
+    "name": "King Abdulaziz University (KAU)",
+    "region": "SA",
+    "country": "Saudi Arabia",
+    "official_domains": [
+      "kau.edu.sa"
+    ],
+    "start_urls": [
+      "http://www.kau.edu.sa/home_english.aspx"
+    ],
+    "notes": "QS World University Rankings 2027 rank 200 (display position 200); official homepage discovered via ROR https://ror.org/02ma4wv74. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "loughborough-university",
+    "name": "Loughborough University",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "lboro.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.lboro.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 203 (display position 203); official homepage discovered via ROR https://ror.org/04vg4w365. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "chulalongkorn-university",
+    "name": "Chulalongkorn University",
+    "region": "TH",
+    "country": "Thailand",
+    "official_domains": [
+      "chula.ac.th"
+    ],
+    "start_urls": [
+      "http://www.chula.ac.th/en"
+    ],
+    "notes": "QS World University Rankings 2027 rank 212 (display position 212); official homepage discovered via ROR https://ror.org/028wp3y58. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "massey-university",
+    "name": "Massey University",
+    "region": "NZ",
+    "country": "New Zealand",
+    "official_domains": [
+      "massey.ac.nz"
+    ],
+    "start_urls": [
+      "https://www.massey.ac.nz/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 215 (display position 215); official homepage discovered via ROR https://ror.org/052czxv31. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-twente",
+    "name": "University of Twente",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "utwente.nl"
+    ],
+    "start_urls": [
+      "https://www.utwente.nl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =223 (display position 224); official homepage discovered via ROR https://ror.org/006hf6230. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-gothenburg",
+    "name": "University of Gothenburg",
+    "region": "SE",
+    "country": "Sweden",
+    "official_domains": [
+      "gu.se"
+    ],
+    "start_urls": [
+      "https://www.gu.se/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 225 (display position 225); official homepage discovered via ROR https://ror.org/01tm6cn81. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "deakin-university",
+    "name": "Deakin University",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "deakin.edu.au"
+    ],
+    "start_urls": [
+      "https://www.deakin.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 227 (display position 227); official homepage discovered via ROR https://ror.org/02czsnj07. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-ottawa",
+    "name": "University of Ottawa",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "uottawa.ca"
+    ],
+    "start_urls": [
+      "https://www.uottawa.ca/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =228 (display position 229); official homepage discovered via ROR https://ror.org/03c4mmv16. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "griffith-university",
+    "name": "Griffith University",
+    "region": "AU",
+    "country": "Australia",
+    "official_domains": [
+      "griffith.edu.au"
+    ],
+    "start_urls": [
+      "https://www.griffith.edu.au/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =230 (display position 231); official homepage discovered via ROR https://ror.org/02sc3r913. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-strathclyde",
+    "name": "University of Strathclyde",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "strath.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.strath.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =230 (display position 232); official homepage discovered via ROR https://ror.org/00n3w3b69. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "tianjin-university",
+    "name": "Tianjin University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "tju.edu.cn"
+    ],
+    "start_urls": [
+      "http://www.tju.edu.cn/english"
+    ],
+    "notes": "QS World University Rankings 2027 rank =235 (display position 236); official homepage discovered via ROR https://ror.org/012tb2g32. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-surrey",
+    "name": "University of Surrey",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "surrey.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.surrey.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =246 (display position 247); official homepage discovered via ROR https://ror.org/00ks66431. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-calgary",
+    "name": "University of Calgary",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "ucalgary.ca"
+    ],
+    "start_urls": [
+      "https://www.ucalgary.ca/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 249 (display position 249); official homepage discovered via ROR https://ror.org/03yjb2x39. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "maastricht-university",
+    "name": "Maastricht University",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "maastrichtuniversity.nl"
+    ],
+    "start_urls": [
+      "https://www.maastrichtuniversity.nl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 254 (display position 254); official homepage discovered via ROR https://ror.org/02jz4aj89. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-porto",
+    "name": "University of Porto",
+    "region": "PT",
+    "country": "Portugal",
+    "official_domains": [
+      "up.pt"
+    ],
+    "start_urls": [
+      "https://www.up.pt/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =255 (display position 256); official homepage discovered via ROR https://ror.org/043pwc612. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-gottingen",
+    "name": "University of Göttingen",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "uni-goettingen.de"
+    ],
+    "start_urls": [
+      "http://www.uni-goettingen.de/en/1.html"
+    ],
+    "notes": "QS World University Rankings 2027 rank =261 (display position 262); official homepage discovered via ROR https://ror.org/01y9bpm73. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-macau",
+    "name": "University of Macau",
+    "region": "MO",
+    "country": "Macau SAR",
+    "official_domains": [
+      "um.edu.mo",
+      "umac.mo"
+    ],
+    "start_urls": [
+      "https://www.um.edu.mo/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 267 (display position 267); official homepage discovered via ROR https://ror.org/01r4q9n85. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-cologne",
+    "name": "University of Cologne",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "portal.uni-koeln.de"
+    ],
+    "start_urls": [
+      "http://www.portal.uni-koeln.de/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 269 (display position 269); official homepage discovered via ROR https://ror.org/00rcxh774. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-milan",
+    "name": "University of Milan",
+    "region": "IT",
+    "country": "Italy",
+    "official_domains": [
+      "unimi.it"
+    ],
+    "start_urls": [
+      "https://www.unimi.it/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =270 (display position 271); official homepage discovered via ROR https://ror.org/00wjc7c48. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "charles-university",
+    "name": "Charles University",
+    "region": "CZ",
+    "country": "Czechia",
+    "official_domains": [
+      "cuni.cz"
+    ],
+    "start_urls": [
+      "https://www.cuni.cz/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =273 (display position 273); official homepage discovered via ROR https://ror.org/024d6js02. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-sussex",
+    "name": "University of Sussex",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "sussex.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.sussex.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =273 (display position 274); official homepage discovered via ROR https://ror.org/00ayhx656. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-galway",
+    "name": "University of Galway",
+    "region": "IE",
+    "country": "Ireland",
+    "official_domains": [
+      "universityofgalway.ie"
+    ],
+    "start_urls": [
+      "https://www.universityofgalway.ie/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 275 (display position 275); official homepage discovered via ROR https://ror.org/03bea9k73. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universitas-airlangga",
+    "name": "Universitas Airlangga",
+    "region": "ID",
+    "country": "Indonesia",
+    "official_domains": [
+      "unair.ac.id"
+    ],
+    "start_urls": [
+      "http://www.unair.ac.id/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 276 (display position 276); official homepage discovered via ROR https://ror.org/04ctejd88. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-antwerp",
+    "name": "University of Antwerp",
+    "region": "BE",
+    "country": "Belgium",
+    "official_domains": [
+      "uantwerpen.be"
+    ],
+    "start_urls": [
+      "https://www.uantwerpen.be/en"
+    ],
+    "notes": "QS World University Rankings 2027 rank =277 (display position 278); official homepage discovered via ROR https://ror.org/008x57b05. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "ucsi-university",
+    "name": "UCSI University",
+    "region": "MY",
+    "country": "Malaysia",
+    "official_domains": [
+      "ucsiuniversity.edu.my"
+    ],
+    "start_urls": [
+      "https://www.ucsiuniversity.edu.my/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 282 (display position 282); official homepage discovered via ROR https://ror.org/019787q29. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-bergen",
+    "name": "University of Bergen",
+    "region": "NO",
+    "country": "Norway",
+    "official_domains": [
+      "uib.no"
+    ],
+    "start_urls": [
+      "http://www.uib.no/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =283 (display position 284); official homepage discovered via ROR https://ror.org/03zga2b32. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-sharjah",
+    "name": "University of Sharjah",
+    "region": "AE",
+    "country": "United Arab Emirates",
+    "official_domains": [
+      "sharjah.ac.ae"
+    ],
+    "start_urls": [
+      "https://www.sharjah.ac.ae/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =283 (display position 285); official homepage discovered via ROR https://ror.org/00engpz63. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-aberdeen",
+    "name": "University of Aberdeen",
+    "region": "UK",
+    "country": "United Kingdom",
+    "official_domains": [
+      "abdn.ac.uk"
+    ],
+    "start_urls": [
+      "https://www.abdn.ac.uk/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 288 (display position 288); official homepage discovered via ROR https://ror.org/016476m91. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-warsaw",
+    "name": "University of Warsaw",
+    "region": "PL",
+    "country": "Poland",
+    "official_domains": [
+      "fuw.edu.pl",
+      "en.uw.edu.pl"
+    ],
+    "start_urls": [
+      "http://en.uw.edu.pl/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =289 (display position 290); official homepage discovered via ROR https://ror.org/039bjqg32. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "university-of-waikato",
+    "name": "University of Waikato",
+    "region": "NZ",
+    "country": "New Zealand",
+    "official_domains": [
+      "waikato.ac.nz"
+    ],
+    "start_urls": [
+      "https://www.waikato.ac.nz/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =293 (display position 294); official homepage discovered via ROR https://ror.org/013fsnh78. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "stellenbosch-university",
+    "name": "Stellenbosch University",
+    "region": "ZA",
+    "country": "South Africa",
+    "official_domains": [
+      "sun.ac.za"
+    ],
+    "start_urls": [
+      "https://www.sun.ac.za/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =296 (display position 296); official homepage discovered via ROR https://ror.org/05bk57929. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "dalhousie-university",
+    "name": "Dalhousie University",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "dal.ca"
+    ],
+    "start_urls": [
+      "https://www.dal.ca/"
+    ],
+    "notes": "QS World University Rankings 2027 rank 298 (display position 298); official homepage discovered via ROR https://ror.org/01e6qks80. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "sichuan-university",
+    "name": "Sichuan University",
+    "region": "CN",
+    "country": "China (Mainland)",
+    "official_domains": [
+      "scu.edu.cn"
+    ],
+    "start_urls": [
+      "https://scu.edu.cn/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =300 (display position 300); official homepage discovered via ROR https://ror.org/011ashp19. Review undergraduate admissions entry pages before using for final requirement advice."
+  },
+  {
+    "id": "universitat-heidelberg",
+    "name": "Universität Heidelberg",
+    "region": "DE",
+    "country": "Germany",
+    "official_domains": [
+      "uni-heidelberg.de"
+    ],
+    "start_urls": [
+      "https://www.uni-heidelberg.de/en/study"
+    ],
+    "notes": "QS World University Rankings 2027 rank 86 (display position 86); Official Heidelberg University study page manually verified. Review current programme-specific requirements before final advice."
+  },
+  {
+    "id": "queens-university-kingston",
+    "name": "Queen's University at Kingston",
+    "region": "CA",
+    "country": "Canada",
+    "official_domains": [
+      "queensu.ca"
+    ],
+    "start_urls": [
+      "https://www.queensu.ca/admission/"
+    ],
+    "notes": "QS World University Rankings 2027 rank =179 (display position 181); Official Queen's University undergraduate admission page manually verified. Review current programme-specific requirements before final advice."
+  },
+  {
+    "id": "radboud-university",
+    "name": "Radboud University",
+    "region": "NL",
+    "country": "Netherlands",
+    "official_domains": [
+      "ru.nl"
+    ],
+    "start_urls": [
+      "https://www.ru.nl/en/education"
+    ],
+    "notes": "QS World University Rankings 2027 rank =283 (display position 283); Official Radboud University education page manually verified. Review current programme-specific requirements before final advice."
+  }
+]
