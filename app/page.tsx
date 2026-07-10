@@ -28,7 +28,7 @@ export default function Home() {
   const [interests,setInterests]=useState(""); const [profileResult,setProfileResult]=useState<string[]>([]);
   const [essay,setEssay]=useState(""); const [prompt,setPrompt]=useState(""); const [review,setReview]=useState<ReturnType<typeof scoreEssay>|null>(null);
   const [materials,setMaterials]=useState(""); const [draft,setDraft]=useState(""); const [school,setSchool]=useState("");
-  useEffect(()=>{ fetch("/data/official_sources.json").then(r=>r.json()).then(setSchools); },[]);
+  useEffect(()=>{ fetch("./data/official_sources.json").then(r=>r.json()).then(setSchools); },[]);
   const filtered=useMemo(()=>schools.filter(s=>(!region||s.region===region)&&(!query||`${s.name} ${s.country} ${s.official_domains.join(" ")}`.toLowerCase().includes(query.toLowerCase()))).slice(0,40),[schools,query,region]);
   function recommend(e:FormEvent){e.preventDefault(); const t=interests.toLowerCase(); const picks:string[]=[]; if(/ai|人工智能|算法|编程|robot|机器人/.test(t)) picks.push("电子与计算机工程（ECE）","计算机科学与人工智能","机器人与智能系统"); if(/business|商业|管理|经济|data|数据/.test(t)) picks.push("数据科学与商业分析","工业工程与决策分析"); if(/mechan|机械|物理|制造/.test(t)) picks.push("机械工程","机电一体化"); setProfileResult((picks.length?picks:["工程与技术方向","跨学科数据分析","应用科学"]).slice(0,4)); }
   function generate(e:FormEvent){e.preventDefault(); const focus=school?`申请 ${school}`:"申请目标项目"; setDraft(`我对这一领域的兴趣并非始于一个抽象概念，而是来自一次需要把想法转化为可运行方案的经历。${materials||"在课程与项目实践中，我逐渐学会从真实限制出发，拆解问题、验证假设并迭代方案。"}\n\n这段经历让我认识到，技术能力的价值不仅在于得到答案，更在于建立一套可检验的思考过程。我希望通过${focus}，进一步学习理论基础、系统设计与跨学科协作，并把这些能力用于解决真实世界的问题。\n\n未来，我希望继续围绕具体问题开展项目，在实践中理解技术、社会需求与责任之间的联系。这也是我选择该专业并希望加入这一学习共同体的原因。`); }
